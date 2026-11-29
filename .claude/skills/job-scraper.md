@@ -227,3 +227,6 @@ Account Executive/Manager. כותרת הדוח: "Account Executive / Account Man
 
 ## Jobify (נוסף 2026-11-29)
 נוסף מקור `jobify` (`jobify360.co.il/jobs`) ל-`SOURCE_DOMAINS` ב-`scan.py` ול-`config.json` → `sources`. כעת 16 שאילתות ביום = ~960 קרדיטים בחודש (כמעט כל המכסה החינמית של 1,000 — אין מקום לעוד מקורות). טרם נבדק בריצה אמיתית.
+
+## 2026-11-29: הוסרו Gotfriends ו-Nisha, ורק משרות בישראל
+`config.json`: `gotfriends` ו-`nisha` = false (תרמו משרה אחת כל אחד מאז אוקטובר). 12 שאילתות ביום (~720 קרדיטים/חודש). GPT מחזיר `in_israel` (prompt ב-`scan.py`) ו-`job_scraper.process_jobs` זורק `in_israel is False`. טרם נבדק בריצה אמיתית — לבדוק אחרי 2026-12-01 שלא נזרקות משרות ישראליות ושאין משרות חו"ל.

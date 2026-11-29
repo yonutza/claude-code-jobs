@@ -60,7 +60,7 @@ def load_config():
 
 
 # Tavily free plan = 1,000 credits/month; advanced search costs 2. One query per
-# source+category (all terms OR-ed) + 2 German queries = 16 queries/day ~ 960
+# source+category (all terms OR-ed) + 2 German queries = 12 queries/day ~ 720
 # credits/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
 TERMS_PER_QUERY = 10
 GERMAN_QUERIES = 2
@@ -87,7 +87,7 @@ def build_queries(config):
 
     german_cfg = config.get("german_preference", {})
     if german_cfg.get("enabled"):
-        all_domains = sorted({d for domains in SOURCE_DOMAINS.values() for d in domains})
+        all_domains = sorted({d for s, ds in SOURCE_DOMAINS.items() if sources.get(s) for d in ds})
         for term in german_cfg.get("search_terms", [])[:GERMAN_QUERIES]:
             queries.append(("cs", f'"{term}" customer success OR account executive OR account manager Israel jobs', all_domains))
 
@@ -190,6 +190,13 @@ For each item, output:
   false if unclear
 - "stable_growth": true if there's a positive growth/funding signal; false
   if unclear
+
+- "in_israel": true only if the job itself is located in Israel (or is a
+  remote role explicitly open to people in Israel). false if it is based
+  abroad or targets residents of another country. A foreign target market
+  (e.g. "US market") is fine when the job sits in Israel. For global boards
+  (LinkedIn, Greenhouse, Lever) require a sign of Israel; for Israeli sites
+  (AllJobs, Secret Tel Aviv, Jobify) default to true.
 
 Return a JSON object: {{"jobs": [...]}}. One entry per input item (unless
 skipped per the rule above).

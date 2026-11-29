@@ -139,6 +139,8 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
 
         if is_senior(title):
             continue
+        if job.get("in_israel") is False:  # candidate wants Israel-based jobs only
+            continue
         if not is_valid_location(location):
             continue
 
