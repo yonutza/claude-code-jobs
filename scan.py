@@ -43,6 +43,7 @@ SOURCE_DOMAINS = {
     "nisha": ["nisha.co.il"],
     "secret_tel_aviv": ["secrettelaviv.com"],
     "greenhouse_lever": ["boards.greenhouse.io", "jobs.lever.co"],
+    "jobify": ["jobify360.co.il/jobs"],
 }
 
 
@@ -59,7 +60,7 @@ def load_config():
 
 
 # Tavily free plan = 1,000 credits/month; advanced search costs 2. One query per
-# source+category (all terms OR-ed) + 2 German queries = 14 queries/day ~ 840
+# source+category (all terms OR-ed) + 2 German queries = 16 queries/day ~ 960
 # credits/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
 TERMS_PER_QUERY = 10
 GERMAN_QUERIES = 2
