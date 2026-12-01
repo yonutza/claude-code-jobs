@@ -233,3 +233,5 @@ Account Executive/Manager. כותרת הדוח: "Account Executive / Account Man
 
 ## 2026-12-01: סינון לפי רקע נדרש
 לבקשת המשתמש לא להציג משרות שדורשות רקע משפטי או הנדסאי: שדה `excluded_background` ב-prompt של `scan.py` + `EXCLUDE_BACKGROUND_TITLE` ב-`job_scraper.py`. מגבלה: GPT רואה רק 600 תווים מהמודעה, כך שדרישה שמופיעה בהמשך עלולה להתפספס. טרם נבדק בריצה אמיתית.
+
+- 2026-12-01: הורחב גם לתואר בהנדסה, ראיית חשבון ורקע בתכנות (דרישת חובה בלבד, לא "יתרון"). בכוונה אין סינון כותרת על "engineer"/"developer"/"מפתח" (היה פוסל Solutions Engineer, Business Developer, "לקוחות מפתח").

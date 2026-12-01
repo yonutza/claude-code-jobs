@@ -193,7 +193,10 @@ For each item, output:
 
 - "excluded_background": true if the job requires a professional background
   the candidate does not have: a legal background (law degree, lawyer,
-  legal experience, רקע משפטי) or a practical-engineer diploma (הנדסאי),
+  legal experience, רקע משפטי), a practical-engineer diploma (הנדסאי), a
+  degree in engineering, an accounting background (CPA, ראיית חשבון), or a
+  programming/coding background (writing code, software development),
+  whether stated as required or mandatory (an "advantage only" is false),
   including when only listed in the title; false if unclear or merely a
   company in the legal field with no such requirement
 - "in_israel": true only if the job itself is located in Israel (or is a
