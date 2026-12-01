@@ -35,6 +35,8 @@ def make_job_id(source: str, title: str, company: str) -> str:
     return f"{source}_{t}_{c}"
 
 
+EXCLUDE_BACKGROUND_TITLE = ["legal", "lawyer", "משפט", "עורך דין", "עו\"ד", "הנדסאי"]
+
 EXCLUDE_SENIORITY = [
     "senior", "sr.", "sr ", "lead", "head of", "director", "vp ", "vice president",
     "principal", "staff", "בכיר", "מנהל בכיר", "team lead", "manager of managers",
@@ -138,6 +140,10 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
         title_company_seen.add(key)
 
         if is_senior(title):
+            continue
+        # Requirements the candidate does not meet (legal background, practical
+        # engineer): GPT flag, plus a keyword check on the title as a backstop.
+        if job.get("excluded_background") or any(t in title.lower() for t in EXCLUDE_BACKGROUND_TITLE):
             continue
         if job.get("in_israel") is False:  # candidate wants Israel-based jobs only
             continue

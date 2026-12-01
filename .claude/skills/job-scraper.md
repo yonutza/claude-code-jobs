@@ -230,3 +230,6 @@ Account Executive/Manager. כותרת הדוח: "Account Executive / Account Man
 
 ## 2026-11-29: הוסרו Gotfriends ו-Nisha, ורק משרות בישראל
 `config.json`: `gotfriends` ו-`nisha` = false (תרמו משרה אחת כל אחד מאז אוקטובר). 12 שאילתות ביום (~720 קרדיטים/חודש). GPT מחזיר `in_israel` (prompt ב-`scan.py`) ו-`job_scraper.process_jobs` זורק `in_israel is False`. טרם נבדק בריצה אמיתית — לבדוק אחרי 2026-12-01 שלא נזרקות משרות ישראליות ושאין משרות חו"ל.
+
+## 2026-12-01: סינון לפי רקע נדרש
+לבקשת המשתמש לא להציג משרות שדורשות רקע משפטי או הנדסאי: שדה `excluded_background` ב-prompt של `scan.py` + `EXCLUDE_BACKGROUND_TITLE` ב-`job_scraper.py`. מגבלה: GPT רואה רק 600 תווים מהמודעה, כך שדרישה שמופיעה בהמשך עלולה להתפספס. טרם נבדק בריצה אמיתית.

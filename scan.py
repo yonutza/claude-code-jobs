@@ -191,6 +191,11 @@ For each item, output:
 - "stable_growth": true if there's a positive growth/funding signal; false
   if unclear
 
+- "excluded_background": true if the job requires a professional background
+  the candidate does not have: a legal background (law degree, lawyer,
+  legal experience, רקע משפטי) or a practical-engineer diploma (הנדסאי),
+  including when only listed in the title; false if unclear or merely a
+  company in the legal field with no such requirement
 - "in_israel": true only if the job itself is located in Israel (or is a
   remote role explicitly open to people in Israel). false if it is based
   abroad or targets residents of another country. A foreign target market
