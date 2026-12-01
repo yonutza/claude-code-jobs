@@ -11,14 +11,11 @@ on:
     # file) checks the *next* morning at 07:00 rather than same-day, so it
     # reports on results that have had this whole window to land. Times are
     # Israel local + 3h (IDT/summer) in UTC; deliberately non-round minutes.
-    - cron: '37 5 * * *'   # ~08:37 Israel
-    - cron: '41 7 * * *'   # ~10:41 Israel
-    - cron: '43 9 * * *'   # ~12:43 Israel
-    - cron: '47 11 * * *'  # ~14:47 Israel
-    - cron: '53 13 * * *'  # ~16:53 Israel
-    - cron: '59 15 * * *'  # ~18:59 Israel
-    - cron: '11 18 * * *'  # ~21:11 Israel
-    - cron: '41 19 * * *'  # ~22:41 Israel
+    - cron: '37 3 * * *'   # 05:37 Israel (winter)
+    - cron: '41 5 * * *'   # 07:41
+    - cron: '43 7 * * *'   # 09:43
+    - cron: '47 9 * * *'   # 11:47
+    - cron: '53 11 * * *'  # 13:53
   workflow_dispatch: {}
 
 permissions:
