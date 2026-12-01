@@ -11,6 +11,69 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 01/12/2026
+
+## Customer Success (9 משרות)
+
+1. **Slice Global Equity** – [Customer Success Manager - Legal Experience](https://jobify360.co.il/jobs/4450976457-in)
+   _Jobify_
+
+2. **Cloudinary** – [Customer Success Manager, Enterprise Accounts](https://jobs.lever.co/cloudinary/a24bff9c-0b9e-4084-9be9-fc9de916b9b3?lever-source%5B%5D=jobs.techaviv.com)
+   _Lever_
+
+3. **חברה לא ידועה** – [Junior Customer Success Manager](https://jobs.secrettelaviv.com/job/junior-customer-success-manager-19)
+   _Secret Tel Aviv_
+
+4. **חברה לא ידועה** – [Customer Success Operations Manager](https://jobs.secrettelaviv.com/job/customer-success-operations-manager-12)
+   _Secret Tel Aviv_
+
+5. **Jobgether** – [Customer Success Manager](https://jobs.lever.co/jobgether/56185278-56a3-4399-9b50-4c391d35b4b7)
+   _Lever_
+
+6. **Sett** – [Customer Success Manager](https://jobify360.co.il/jobs/3919621496-in)
+   _Jobify_
+
+7. **Techdin** – [Customer Success Manager](https://jobify360.co.il/jobs/389_4D.866-emp)
+   _Jobify_
+
+8. **חברה לא ידועה** – [Customer Success Manager](https://jobify360.co.il/jobs/4065650045-in)
+   _Jobify_
+
+9. **Questar Auto Technologies** – [Global Support & Customer Success Representative](https://jobify360.co.il/jobs/4448877837-in)
+   _Jobify_
+
+## Account Executive / Account Manager / Pre-Sales (9 משרות)
+
+1. **Wolt** – [B2B Enterprise Account Manager - Wolt For Work](https://jobify360.co.il/jobs/4270244932-in)
+   _Jobify_
+
+2. **MAIA Digital** – [LinkedIn Content & Account Manager](https://jobify360.co.il/jobs/4475101635-in)
+   _Jobify_
+
+3. **חברה לא ידועה** – [B2B Account Manager](https://jobs.secrettelaviv.com/job/b2b-account-manager-3)
+   _Secret Tel Aviv_
+
+4. **Cloudinary** – [Account Manager - (Digital Accounts EMEA)](https://jobs.lever.co/cloudinary/b82a7907-b582-4f22-9ba0-9a2506a26e15?lever-source%5B%5D=jobs.techaviv.com)
+   _Lever_
+
+5. **חברה לא ידועה** – [Sales Manager - Utility Key Account Manager - Israel](https://jobify360.co.il/jobs/4346710401-in)
+   _Jobify_
+
+6. **חברה לא ידועה** – [Key Account Manager](https://jobify360.co.il/jobs/4339334258-in)
+   _Jobify_
+
+7. **חברה לא ידועה** – [Technical Account Manager](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8895381)
+   _תל אביב יפו | AllJobs_
+
+8. **Opisoft from SQLINK Group** – [Account Manager](https://jobify360.co.il/jobs/4350130693-in)
+   _central Israel | Jobify_
+
+9. **Baba Entertainment** – [VIP Account Manager](https://jobify360.co.il/jobs/4462226458-in)
+   _Jobify_
+
+---
+סה"כ: 18 משרות חדשות
+
 # דוח משרות יומי - 10/11/2026
 
 ## Customer Success (0 משרות)
@@ -306,15 +369,6 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 סה"כ: 0 משרות חדשות
 
 # דוח משרות יומי - 29/10/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager (0 משרות)
-
----
-סה"כ: 0 משרות חדשות
-
-# דוח משרות יומי - 28/10/2026
 
 ## Customer Success (0 משרות)
 
