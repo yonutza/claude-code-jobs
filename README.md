@@ -11,6 +11,18 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 02/12/2026
+
+## Customer Success (1 משרות)
+
+1. **חברה לא ידועה** – [Customer Success Manager](https://jobify360.co.il/jobs/4037786470-in)
+   _Jobify_
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 1 משרות חדשות
+
 # דוח משרות יומי - 01/12/2026
 
 ## Customer Success (9 משרות)
@@ -360,15 +372,6 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 סה"כ: 0 משרות חדשות
 
 # דוח משרות יומי - 30/10/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager (0 משרות)
-
----
-סה"כ: 0 משרות חדשות
-
-# דוח משרות יומי - 29/10/2026
 
 ## Customer Success (0 משרות)
 
