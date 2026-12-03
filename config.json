@@ -15,6 +15,10 @@
     "marker": "🇩🇪",
     "note": "Candidate speaks German — prioritize roles that list German as requirement or advantage"
   },
+  "edtech": {
+    "enabled": true,
+    "search_terms": ["EdTech", "language learning", "AI learning platform", "adult learning"]
+  },
   "sources": {
     "alljobs": true,
     "gotfriends": false,

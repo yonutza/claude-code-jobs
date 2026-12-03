@@ -60,7 +60,7 @@ def load_config():
 
 
 # Tavily free plan = 1,000 credits/month; advanced search costs 2. One query per
-# source+category (all terms OR-ed) + 2 German queries = 12 queries/day ~ 720
+# source+category (all terms OR-ed) + 2 German queries = 13 queries/day ~ 780
 # credits/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
 TERMS_PER_QUERY = 10
 GERMAN_QUERIES = 2
@@ -90,6 +90,15 @@ def build_queries(config):
         all_domains = sorted({d for s, ds in SOURCE_DOMAINS.items() if sources.get(s) for d in ds})
         for term in german_cfg.get("search_terms", [])[:GERMAN_QUERIES]:
             queries.append(("cs", f'"{term}" customer success OR account executive OR account manager Israel jobs', all_domains))
+
+    edtech_cfg = config.get("edtech", {})
+    if edtech_cfg.get("enabled"):
+        # EdTech companies: roles are the same CS / AE-AM / pre-sales ones, so they
+        # classify into the existing buckets; only the company domain differs.
+        all_domains = sorted({d for s, ds in SOURCE_DOMAINS.items() if sources.get(s) for d in ds})
+        topic = " OR ".join(f'"{t}"' for t in edtech_cfg.get("search_terms", []))
+        roles = "customer success OR account manager OR account executive OR pre-sales"
+        queries.append(("cs", f"({topic}) ({roles}) Israel jobs", all_domains))
 
     return queries
 
