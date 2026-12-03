@@ -211,9 +211,11 @@ For each item, output:
 - "in_israel": true only if the job itself is located in Israel (or is a
   remote role explicitly open to people in Israel). false if it is based
   abroad or targets residents of another country. A foreign target market
-  (e.g. "US market") is fine when the job sits in Israel. For global boards
-  (LinkedIn, Greenhouse, Lever) require a sign of Israel; for Israeli sites
-  (AllJobs, Secret Tel Aviv, Jobify) default to true.
+  (e.g. "US market") is fine when the job sits in Israel. For Greenhouse and
+  Lever (global boards) require a sign of Israel. For LinkedIn and the Israeli
+  sites (AllJobs, Secret Tel Aviv, Jobify) default to true when the location is
+  not stated; use false only with a clear sign the job is abroad (a foreign
+  city or country, "US-based", etc.).
 
 Return a JSON object: {{"jobs": [...]}}. One entry per input item (unless
 skipped per the rule above).
