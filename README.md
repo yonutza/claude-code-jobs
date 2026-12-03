@@ -15,6 +15,24 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 
 ## Customer Success (1 משרות)
 
+1. **Dots** – [Customer Success Specialist](https://www.linkedin.com/jobs/view/4492610485)
+   _Tel Aviv District, Israel | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (2 משרות)
+
+1. **Jobgether** – [Account Executive, SMB | Nordics](https://jobs.lever.co/jobgether/c97c5794-fc2d-4620-a330-7511eca6f4d1)
+   _Lever_
+
+2. **Cloudinary** – [Account Manager - (Digital Accounts EMEA)](https://jobs.lever.co/cloudinary/b82a7907-b582-4f22-9ba0-9a2506a26e15)
+   _Lever_
+
+---
+סה"כ: 3 משרות חדשות
+
+# דוח משרות יומי - 03/12/2026
+
+## Customer Success (1 משרות)
+
 1. **Jobify** – [Customer Success Manager](https://jobify360.co.il/jobs/4473645448-in)
    _Jobify_
 
@@ -366,15 +384,6 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 סה"כ: 1 משרות חדשות
 
 # דוח משרות יומי - 01/11/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager (0 משרות)
-
----
-סה"כ: 0 משרות חדשות
-
-# דוח משרות יומי - 31/10/2026
 
 ## Customer Success (0 משרות)
 
