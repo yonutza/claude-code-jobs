@@ -16,7 +16,12 @@ on:
     - cron: '43 7 * * *'   # 09:43
     - cron: '47 9 * * *'   # 11:47
     - cron: '53 11 * * *'  # 13:53
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Scan even if already scanned today'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,6 +50,7 @@ jobs:
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          FORCE_SCAN: ${{ inputs.force && '1' || '' }}
         run: python scan.py
 
       - name: Commit and push updated results

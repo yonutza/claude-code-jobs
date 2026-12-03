@@ -344,7 +344,7 @@ def main():
         log(f"Scanning paused until {PAUSE_UNTIL} - skipping.")
         return
 
-    if already_scanned_today():
+    if os.environ.get("FORCE_SCAN") != "1" and already_scanned_today():
         log("Already scanned successfully today - skipping this retry attempt.")
         return
 
