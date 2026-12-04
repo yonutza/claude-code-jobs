@@ -11,6 +11,21 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 04/12/2026
+
+## Customer Success (1 משרות)
+
+1. **Cloudinary** – [Customer Success Manager, Enterprise Accounts](https://jobs.lever.co/cloudinary/a24bff9c-0b9e-4084-9be9-fc9de916b9b3/apply)
+   _Lever_
+
+## Account Executive / Account Manager / Pre-Sales (1 משרות)
+
+1. **חברה לא ידועה** – [Commercial Growth Account Executive - Acquisition](https://jobify360.co.il/jobs/8914921-vip)
+   _Jobify_
+
+---
+סה"כ: 2 משרות חדשות
+
 # דוח משרות יומי - 03/12/2026
 
 ## Customer Success (1 משרות)
@@ -382,12 +397,3 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 
 ---
 סה"כ: 1 משרות חדשות
-
-# דוח משרות יומי - 01/11/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager (0 משרות)
-
----
-סה"כ: 0 משרות חדשות

@@ -1,55 +1,39 @@
 {
-  "run_date": "2026-12-03T10:59:29.705266",
+  "run_date": "2026-12-04T04:48:15.058888",
   "cs": [
     {
-      "url": "https://www.linkedin.com/jobs/view/4492610485",
-      "company": "Dots",
-      "title": "Customer Success Specialist",
-      "location": "Tel Aviv District, Israel",
-      "source": "LinkedIn",
-      "description": "Customer Success Manager roles in various companies in Israel.",
+      "url": "https://jobs.lever.co/cloudinary/a24bff9c-0b9e-4084-9be9-fc9de916b9b3/apply",
+      "company": "Cloudinary",
+      "title": "Customer Success Manager, Enterprise Accounts",
+      "location": "",
+      "source": "Lever",
+      "description": "Cloudinary מחפשת מנהל הצלחת לקוחות לחשבונות ארגוניים.",
       "german": false,
       "physical_product": false,
       "europe_customers": false,
       "stable_growth": false,
       "excluded_background": false,
       "in_israel": true,
-      "id": "linkedin_94c04e12a4dc7f39",
+      "id": "greenhouse_lever_48a8f417533d43c3",
       "score": 0
     }
   ],
   "operations": [
     {
-      "url": "https://jobs.lever.co/jobgether/c97c5794-fc2d-4620-a330-7511eca6f4d1",
-      "company": "Jobgether",
-      "title": "Account Executive, SMB | Nordics",
+      "url": "https://jobify360.co.il/jobs/8914921-vip",
+      "company": "",
+      "title": "Commercial Growth Account Executive - Acquisition",
       "location": "",
-      "source": "Lever",
-      "description": "Jobgether מחפשת מנהל/ת חשבונות למכירות בשוק הנורדי.",
+      "source": "Jobify",
+      "description": "ניסיון במכירות טכנולוגיה או SaaS עם רקורד מוכח במכירה למקבלי החלטות טכניים.",
       "german": false,
       "physical_product": false,
-      "europe_customers": true,
+      "europe_customers": false,
       "stable_growth": false,
       "excluded_background": false,
       "in_israel": true,
-      "id": "greenhouse_lever_eb9ffeb8f66e40c6",
-      "score": 1
-    },
-    {
-      "url": "https://jobs.lever.co/cloudinary/b82a7907-b582-4f22-9ba0-9a2506a26e15",
-      "company": "Cloudinary",
-      "title": "Account Manager - (Digital Accounts EMEA)",
-      "location": "",
-      "source": "Lever",
-      "description": "Cloudinary מחפשת מנהל/ת חשבונות דיגיטליים לאזור EMEA.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": true,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "greenhouse_lever_0de0be52ba2b92f5",
-      "score": 1
+      "id": "jobify_94c229648d0b688d",
+      "score": 0
     }
   ]
 }
