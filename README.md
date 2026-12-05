@@ -11,6 +11,30 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 05/12/2026
+
+## Customer Success (3 משרות)
+
+1. **DoiT** – [Customer Success Manager, PerfectScale](https://boards.greenhouse.io/doitintl/jobs/8220690003)
+   _Greenhouse_
+
+2. **Jobgether** – [Customer Success Executive](https://jobs.lever.co/jobgether/2590567f-2d3e-440d-bdf4-2c5283a77d96)
+   _Lever_
+
+3. **Jobgether** – [Manager, Customer Success Enterprise](https://jobs.lever.co/jobgether/48e123c0-2948-4278-96d2-f51223c40778)
+   _Lever_
+
+## Account Executive / Account Manager / Pre-Sales (2 משרות)
+
+1. **Siemens EDA** – [Account Manager - EDA - Israel](https://jobify360.co.il/jobs/4470332423-in)
+   _Jobify_
+
+2. **Amazon Web Services (AWS)** – [Technical Account Manager, Enterprise Support - EMEA-Partner](https://jobify360.co.il/jobs/4440860926-in)
+   _Jobify_
+
+---
+סה"כ: 5 משרות חדשות
+
 # דוח משרות יומי - 04/12/2026
 
 ## Customer Success (1 משרות)
@@ -385,15 +409,3 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 
 ---
 סה"כ: 19 משרות חדשות
-
-# דוח משרות יומי - 02/11/2026
-
-## Customer Success (1 משרות)
-
-1. **חברה לא ידועה** – [Customer Experience Representative](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8807319)
-   _AllJobs_
-
-## Account Executive / Account Manager (0 משרות)
-
----
-סה"כ: 1 משרות חדשות
