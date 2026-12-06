@@ -39,24 +39,51 @@ EXCLUDE_BACKGROUND_TITLE = ["legal", "lawyer", "משפט", "עורך דין", "�
                             "מהנדס", "accountant", "cpa ", "רואה חשבון", "ראיית חשבון", "רו\"ח",
                             "software developer", "programmer", "מתכנת"]
 
-EXCLUDE_SENIORITY = [
-    "senior", "sr.", "sr ", "lead", "head of", "director", "vp ", "vice president",
-    "principal", "staff", "בכיר", "מנהל בכיר", "team lead", "manager of managers",
+# Defaults; config.json's "filters" section is the source of truth when present
+# (it used to hold its own copy that the code silently ignored).
+_DEFAULT_EXCLUDE_SENIORITY = [
+    "senior", "sr.", "sr", "lead", "head of", "director", "vp", "vice president",
+    "principal", "staff", "chief", "בכיר", "מנהל בכיר", "team lead", "manager of managers",
 ]
 
-INCLUDE_LOCATIONS = [
-    "תל אביב", "גוש דן", "מרכז", "רמת גן", "פתח תקווה", "הרצליה", "רעננה",
-    "נתניה", "ראשון לציון", "בני ברק", "גבעתיים", "חולון", "אור יהודה",
-    "חיפה", "יקנעם", "קריית ביאליק", "קריות",
-    "tel aviv", "herzliya", "raanana", "haifa", "yokneam", "center", "central",
-    "petah tikva", "rishon", "netanya", "ramat gan",
-    "remote", "hybrid",  # include remote/hybrid - can filter manually
+# Places that prove a job is in Israel (also the location allow-list).
+_DEFAULT_ISRAEL_PLACES = [
+    "israel", "ישראל",
+    "תל אביב", "גוש דן", "מרכז", "רמת גן", "פתח תקווה", "פתח תקוה", "הרצליה", "רעננה",
+    "נתניה", "ראשון לציון", "בני ברק", "גבעתיים", "חולון", "בת ים", "אור יהודה",
+    "כפר סבא", "הוד השרון", "ראש העין", "קריית אונו", "יהוד", "שוהם", "לוד", "רחובות",
+    "נס ציונה", "מודיעין", "איירפורט סיטי", "קיסריה", "ירושלים", "באר שבע",
+    "חיפה", "יקנעם", "קריית ביאליק", "קריות", "מגדל העמק", "נצרת",
+    "tel aviv", "herzliya", "herzelia", "raanana", "ra'anana", "haifa", "yokneam", "yoqneam",
+    "petah tikva", "petah tiqva", "petach tikva", "rishon", "netanya", "ramat gan",
+    "givatayim", "bnei brak", "holon", "bat yam", "or yehuda", "kfar saba", "hod hasharon",
+    "rosh haayin", "rosh ha'ayin", "kiryat ono", "yehud", "airport city", "lod", "rehovot",
+    "ness ziona", "nes ziona", "modiin", "modi'in", "caesarea", "jerusalem", "beer sheva",
+    "be'er sheva", "migdal haemek", "nazareth",
 ]
+
+# Location values that are fine without naming a place in Israel.
+_GENERIC_OK_LOCATIONS = ["remote", "hybrid", "center", "central"]
+
+_config = {}
+try:
+    with open(Path(__file__).parent / "config.json", encoding="utf-8") as _f:
+        _config = json.load(_f).get("filters", {})
+except (OSError, ValueError):
+    pass
+
+EXCLUDE_SENIORITY = _config.get("exclude_seniority") or _DEFAULT_EXCLUDE_SENIORITY
+ISRAEL_PLACES = _config.get("include_locations") or _DEFAULT_ISRAEL_PLACES
+TARGET_COUNT = int(_config.get("target_count_per_type") or 10)
 
 CS_TERMS = [
     "customer success", "csm", "customer success manager", "customer success specialist",
-    "client success", "הצלחת לקוחות", "לקוחות",
+    "client success", "הצלחת לקוחות", "מנהל הצלחת לקוחות",
     "customer experience", "cx manager", "client manager", "customer advocate",
+    # Added 2026-12-06: same job family, different names.
+    "onboarding", "implementation manager", "implementation specialist",
+    "implementation consultant", "client services", "customer engagement",
+    "renewals manager", "customer adoption", "adoption manager", "אונבורדינג", "מנהל הטמעה",
 ]
 
 # Repurposed 2026-07-13: was Operations (operations manager, RevOps, etc.) - the
@@ -66,24 +93,56 @@ CS_TERMS = [
 # search terms and the human-facing report heading changed.
 OPS_TERMS = [
     "account executive", "account manager", "sales account manager",
-    "key account manager", "strategic account manager", "senior account executive",
-    "מנהל לקוחות", "מנהל תיקי לקוחות", "אקאונט",
+    "key account manager", "strategic account manager", "account management",
+    "מנהל לקוחות", "מנהל תיקי לקוחות", "מנהל קשרי לקוחות", "אקאונט",
+    "partner manager", "channel manager", "client partner",
     # Added 2026-11-02: Pre-Sales roles share this second bucket.
-    "pre-sales", "presales", "pre sales", "solutions engineer",
-    "solution consultant", "פרה סייל",
+    "pre-sales", "presales", "pre sales", "presale", "solutions engineer", "solution engineer",
+    "solution consultant", "solutions consultant", "פרה סייל", "פרי סייל", "פריסייל", "פרה-סייל",
 ]
+
+# Hebrew job titles use gendered slash forms ("מנהל/ת", "מנהלת") that break
+# plain substring matching - fold them to the base form first.
+_HEBREW_GENDER = [(re.compile(r"\s*/\s*(ת|ית|ה|יות)(?=[\s,)\-–]|$)"), ""),
+                  (re.compile(r"\((ת|ית|ה)\)"), ""),
+                  (re.compile(r"מנהלת"), "מנהל")]
+
+
+def normalize_title(title: str) -> str:
+    t = (title or "").lower()
+    for pat, rep in _HEBREW_GENDER:
+        t = pat.sub(rep, t)
+    return re.sub(r"\s+", " ", t)
+
+
+def _has_term(text: str, term: str) -> bool:
+    term = term.lower()
+    if re.fullmatch(r"[a-z .'-]+", term):
+        # English terms need word boundaries: "lead" must not match "leading",
+        # "staff" not "staffing", "sr" not "isr".
+        return re.search(r"(?<![a-z])" + re.escape(term.strip()) + r"(?![a-z])", text) is not None
+    return term in text
 
 
 def is_senior(title: str) -> bool:
-    t = title.lower()
-    return any(s in t for s in EXCLUDE_SENIORITY)
+    t = normalize_title(title)
+    return any(_has_term(t, s) for s in EXCLUDE_SENIORITY)
+
+
+def _norm_location(location: str) -> str:
+    return re.sub(r"[-–_,]+", " ", (location or "").lower())
+
+
+def has_israel_signal(location: str) -> bool:
+    loc = _norm_location(location)
+    return any(p.lower().replace("-", " ") in loc for p in ISRAEL_PLACES)
 
 
 def is_valid_location(location: str) -> bool:
     if not location or location.strip() == "":
         return True  # no location specified = include (might be remote)
-    loc = location.lower()
-    return any(l.lower() in loc for l in INCLUDE_LOCATIONS)
+    loc = _norm_location(location)
+    return has_israel_signal(location) or any(g in loc for g in _GENERIC_OK_LOCATIONS)
 
 
 GERMAN_TERMS = [
@@ -96,7 +155,9 @@ def score_job(job: dict) -> int:
     """Returns a priority score. Higher = show first."""
     score = 0
     text = (job.get("title", "") + " " + job.get("description", "") + " " + job.get("notes", "")).lower()
-    if any(t in text for t in GERMAN_TERMS):
+    # GPT's own "german" flag counts too (it reads the full posting, the
+    # keyword check only sees the one-line summary).
+    if job.get("german") or any(t in text for t in GERMAN_TERMS):
         score += 2
         job["german"] = True
     if job.get("physical_product") or job.get("europe_customers"):
@@ -107,7 +168,7 @@ def score_job(job: dict) -> int:
 
 
 def classify_job(title: str) -> str | None:
-    t = title.lower()
+    t = normalize_title(title)
     cs_score = sum(1 for term in CS_TERMS if term.lower() in t)
     ops_score = sum(1 for term in OPS_TERMS if term.lower() in t)
     if cs_score > 0 and cs_score >= ops_score:
@@ -117,11 +178,29 @@ def classify_job(title: str) -> str | None:
     return None
 
 
-def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
-    """Filter, classify, and deduplicate raw job list."""
+DROP_REASON_LABELS = {
+    "duplicate": "כפילות",
+    "senior": "בכירות",
+    "background": "דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות)",
+    "abroad": "מחוץ לישראל",
+    "location": "מיקום",
+    "not_relevant": "תפקיד לא רלוונטי",
+}
+
+
+def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict:
+    """Filter, classify, and deduplicate raw job list. Also counts why each
+    dropped job was dropped (results["stats"]), so an empty report can be
+    explained instead of guessed at."""
     cs_jobs = []
     ops_jobs = []
     title_company_seen = set()
+    drops = {k: 0 for k in DROP_REASON_LABELS}
+    dropped_titles = {k: [] for k in DROP_REASON_LABELS}
+
+    def drop(reason, job):
+        drops[reason] += 1
+        dropped_titles[reason].append(f"{job.get('title', '')} @ {job.get('company', '')} [{job.get('location', '')}]")
 
     for job in raw_jobs:
         job_id = job.get("id") or make_job_id(
@@ -138,18 +217,23 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
 
         key = f"{title.lower().strip()}|{company.lower().strip()}"
         if key in title_company_seen:
+            drop("duplicate", job)
             continue
         title_company_seen.add(key)
 
         if is_senior(title):
+            drop("senior", job)
             continue
         # Requirements the candidate does not meet (legal, engineering, accounting,
         # programming): GPT flag, plus a keyword check on the title as a backstop.
         if job.get("excluded_background") or any(t in title.lower() for t in EXCLUDE_BACKGROUND_TITLE):
+            drop("background", job)
             continue
         if job.get("in_israel") is False:  # candidate wants Israel-based jobs only
+            drop("abroad", job)
             continue
         if not is_valid_location(location):
+            drop("location", job)
             continue
 
         job_type = classify_job(title)
@@ -157,6 +241,8 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
             cs_jobs.append(job)
         elif job_type == "operations":
             ops_jobs.append(job)
+        else:
+            drop("not_relevant", job)
 
     # Score and sort: German-preferred jobs first
     for job in cs_jobs:
@@ -168,8 +254,14 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict[str, list[dict]]:
     ops_jobs.sort(key=lambda j: j.get("score", 0), reverse=True)
 
     return {
-        "cs": cs_jobs[:10],
-        "operations": ops_jobs[:10],
+        "cs": cs_jobs[:TARGET_COUNT],
+        "operations": ops_jobs[:TARGET_COUNT],
+        "stats": {
+            "checked": len(raw_jobs),
+            "drops": drops,
+            "dropped_titles": dropped_titles,
+            "extra_matches": max(0, len(cs_jobs) - TARGET_COUNT) + max(0, len(ops_jobs) - TARGET_COUNT),
+        },
     }
 
 
@@ -239,6 +331,15 @@ def format_report(results: dict[str, list[dict]]) -> str:
     lines.append(f"---")
     german_note = f" | {german_count} עם יתרון גרמנית 🇩🇪" if german_count else ""
     lines.append(f'סה"כ: {total} משרות חדשות{german_note}')
+
+    stats = results.get("stats")
+    if stats:
+        parts = [f"{n} {DROP_REASON_LABELS[k]}" for k, n in stats["drops"].items() if n]
+        lines.append("")
+        lines.append(f"_נבדקו {stats['checked']} משרות חדשות"
+                     + (f". נפסלו: {', '.join(parts)}" if parts else "") + "._")
+        if stats.get("extra_matches"):
+            lines.append(f"_עוד {stats['extra_matches']} משרות מתאימות יופיעו בימים הבאים._")
     return "\n".join(lines)
 
 

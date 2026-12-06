@@ -3,9 +3,18 @@
     "cs": ["customer success", "customer success manager", "CSM"],
     "operations": ["account executive", "account manager", "sales account manager", "key account manager", "strategic account manager", "pre-sales", "presales", "solutions engineer"]
   },
+  "search_terms_hebrew": {
+    "note": "Searched only on Hebrew job sites (AllJobs).",
+    "cs": ["מנהל/ת הצלחת לקוחות", "הצלחת לקוחות", "Customer Success"],
+    "operations": ["מנהל/ת תיקי לקוחות", "מנהל/ת לקוחות", "אקאונט מנג'ר", "פרי סייל"]
+  },
   "filters": {
-    "exclude_seniority": ["senior", "sr.", "lead", "head of", "director", "vp", "principal", "staff", "בכיר"],
-    "include_locations": ["תל אביב", "גוש דן", "מרכז", "רמת גן", "פתח תקווה", "הרצליה", "רעננה", "חיפה", "יקנעם", "tel aviv", "herzliya", "raanana", "haifa", "yokneam", "center"],
+    "exclude_seniority": ["senior", "sr.", "sr", "lead", "head of", "director", "vp", "vice president", "principal", "staff", "chief", "team lead", "manager of managers", "בכיר", "מנהל בכיר"],
+    "include_locations": [
+      "israel", "ישראל",
+      "תל אביב", "גוש דן", "מרכז", "רמת גן", "פתח תקווה", "פתח תקוה", "הרצליה", "רעננה", "נתניה", "ראשון לציון", "בני ברק", "גבעתיים", "חולון", "בת ים", "אור יהודה", "כפר סבא", "הוד השרון", "ראש העין", "קריית אונו", "יהוד", "שוהם", "לוד", "רחובות", "נס ציונה", "מודיעין", "איירפורט סיטי", "קיסריה", "ירושלים", "באר שבע", "חיפה", "יקנעם", "קריית ביאליק", "קריות", "מגדל העמק", "נצרת",
+      "tel aviv", "herzliya", "herzelia", "raanana", "ra'anana", "haifa", "yokneam", "yoqneam", "petah tikva", "petah tiqva", "petach tikva", "rishon", "netanya", "ramat gan", "givatayim", "bnei brak", "holon", "bat yam", "or yehuda", "kfar saba", "hod hasharon", "rosh haayin", "rosh ha'ayin", "kiryat ono", "yehud", "airport city", "lod", "rehovot", "ness ziona", "nes ziona", "modiin", "modi'in", "caesarea", "jerusalem", "beer sheva", "be'er sheva", "migdal haemek", "nazareth"
+    ],
     "target_count_per_type": 10
   },
   "german_preference": {
@@ -27,5 +36,15 @@
     "secret_tel_aviv": true,
     "greenhouse_lever": true,
     "jobify": true
+  },
+  "company_boards": {
+    "note": "Read directly from each company's official public job board (free, no search credits, every open role). Checked 2026-12-06: each had open roles in Israel. To add a company, find its careers page URL: job-boards.greenhouse.io/<name>, jobs.lever.co/<name> or jobs.ashbyhq.com/<name>.",
+    "greenhouse": ["riskified", "yotpo", "appsflyer", "forter", "catonetworks", "wizinc", "axonius", "gongio", "transmitsecurity", "island", "jfrog", "payoneer", "via", "taboola", "similarweb", "nanit", "optimove", "bigid", "orcasecurity", "fireblocks", "tipaltisolutions", "nice", "datadog", "okta", "elastic", "mongodb", "gitlab", "pendo", "apiiro", "cymulate", "safebreach", "augury"],
+    "lever": ["cloudinary"],
+    "ashby": ["honeybook", "redis", "unit", "moonactive", "finout"]
+  },
+  "openai_models": {
+    "note": "First model in this list that the OpenAI account can use is picked each run.",
+    "preferred": ["gpt-5-mini", "gpt-4.1-mini", "gpt-4o"]
   }
 }
