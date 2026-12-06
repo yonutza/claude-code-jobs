@@ -1,8 +1,9 @@
 # claude-code-jobs
 
 Daily job scanner for Customer Success and Account Executive/Manager roles in Israel.
-Runs via GitHub Actions: searches via the Tavily Search API, extracted and
-scored by GPT-4o, filtered/deduplicated by job_scraper.py.
+Runs via GitHub Actions: searches job sites via the Tavily Search API and reads
+the official job boards of the companies in `config.json` (Greenhouse/Lever/Ashby);
+an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
 
 - `seen_jobs.json` - IDs of jobs already reported (used for deduplication).
 - `latest_results.json` - results from the most recent scan.
@@ -10,6 +11,60 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 - Shortlisted jobs get a final liveness check; postings no longer accepting
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
+
+# דוח משרות יומי - 06/12/2026
+
+## Customer Success (4 משרות)
+
+1. **DoiT International** – [Customer Success Manager, PerfectScale](https://job-boards.greenhouse.io/doitintl/jobs/8220690003)
+   _Remote (open to Israel) | Greenhouse_
+
+2. **Similarweb** – [Customer Success Manager - Enterprise](https://job-boards.greenhouse.io/similarweb/jobs/8437719)
+   _Tel Aviv | Greenhouse_
+
+3. **Similarweb** – [Customer Success Manager- SMB ](https://job-boards.greenhouse.io/similarweb/jobs/8377855)
+   _Tel aviv, Israel | Greenhouse_
+
+4. **Cloudinary** – [Customer Success Manager, Enterprise Accounts](https://jobs.lever.co/cloudinary/a24bff9c-0b9e-4084-9be9-fc9de916b9b3)
+   _Israel | Lever_
+
+## Account Executive / Account Manager / Pre-Sales (10 משרות)
+
+1. **Riskified** – [Account Executive - Emerging Products](https://www.riskified.com/careers/job-description/?gh_jid=8961954002)
+   _Tel Aviv | Greenhouse_
+
+2. **AppsFlyer** – [Account Executive- Russian Speaker](https://careers.appsflyer.com/jobs/position/8926348002?gh_jid=8926348002)
+   _Herzliya | Greenhouse_
+
+3. **Wiz, Inc.** – [Enterprise Account Executive](https://www.wiz.io/careers/job/4663668006/:title?gh_jid=4663668006)
+   _Tel Aviv | Greenhouse_
+
+4. **Similarweb** – [Enterprise Account Manager](https://job-boards.greenhouse.io/similarweb/jobs/8312125)
+   _Tel Aviv | Greenhouse_
+
+5. **Datadog** – [Commercial Account Executive - Israel](https://careers.datadoghq.com/detail/8245889/?gh_jid=8245889)
+   _Tel Aviv, Israel | Greenhouse_
+
+6. **Datadog** – [Strategic Account Executive - Israel](https://careers.datadoghq.com/detail/7297575/?gh_jid=7297575)
+   _Israel, Remote | Greenhouse_
+
+7. **MongoDB** – [Commercial Growth Account Executive - Acquisition](https://www.mongodb.com/careers/job/?gh_jid=8143761)
+   _Tel Aviv | Greenhouse_
+
+8. **MongoDB** – [Enterprise Account Executive (Cyber)](https://www.mongodb.com/careers/job/?gh_jid=7628750)
+   _Tel Aviv | Greenhouse_
+
+9. **MongoDB** – [Enterprise Account Executive, Growth](https://www.mongodb.com/careers/job/?gh_jid=7996805)
+   _Israel | Greenhouse_
+
+10. **MongoDB** – [Enterprise Account Executive, Growth (Digital Native)](https://www.mongodb.com/careers/job/?gh_jid=6640101)
+   _Tel Aviv | Greenhouse_
+
+---
+סה"כ: 14 משרות חדשות
+
+_נבדקו 74 משרות חדשות. נפסלו: 1 כפילות, 15 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
+_עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 # דוח משרות יומי - 06/12/2026
 
@@ -322,33 +377,3 @@ scored by GPT-4o, filtered/deduplicated by job_scraper.py.
 
 ---
 סה"כ: 13 משרות חדשות
-
-# דוח משרות יומי - 04/11/2026
-
-## Customer Success (2 משרות)
-
-1. **BlueCat** – [Customer Success Manager](https://jobs.lever.co/bluecatnetworks/1a7027d0-d42a-48d3-a7bc-fddec5b9f635/apply)
-   _Lever_
-
-2. **Heidi** – [Customer Success Manager, Mid-Market](https://www.linkedin.com/jobs/view/customer-success-manager-mid-market-expression-of-interest-at-heidi-4482164326)
-   _LinkedIn_
-
-## Account Executive / Account Manager / Pre-Sales (5 משרות)
-
-1. **Kpler** – [Account Manager (Financial) - EMEA](https://jobs.lever.co/kpler/ec047856-55e1-4f01-b882-7f609c11fb3d)
-   _Lever_
-
-2. **Dendreon Pharmaceuticals LLC** – [Key Account Manager - Upstate New York](https://boards.greenhouse.io/dendreon/jobs/4450636009)
-   _Greenhouse_
-
-3. **Integrated Production Solutions (IPS)** – [Integration Account Manager](https://www.linkedin.com/jobs/view/integration-account-manager-at-integrated-production-solutions-ips-4485731309)
-   _LinkedIn_
-
-4. **Workato** – [Account Executive](https://boards.greenhouse.io/workato/jobs/8921187002)
-   _Greenhouse_
-
-5. **Zadara** – [Account Manager](https://jobs.lever.co/Zadara/0d55223e-e479-4b2f-9d45-ae7d3a7e103e)
-   _Lever_
-
----
-סה"כ: 7 משרות חדשות
