@@ -16,6 +16,21 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
 
 ## Customer Success (1 משרות)
 
+1. **חברה לא ידועה** – [Customer Success Manager – LATAM (Spanish Speaker)](https://jobs.secrettelaviv.com/job/customer-success-manager-latam-spanish-speaker)
+   _Secret Tel Aviv_
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 1 משרות חדשות
+
+_נבדקו 50 משרות חדשות. נפסלו: 1 כפילות, 11 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 5 מיקום, 7 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
+# דוח משרות יומי - 08/12/2026
+
+## Customer Success (1 משרות)
+
 1. **Mize** – [Customer Success Manager](https://jobs.secrettelaviv.com/job/customer-success-manager-655)
    _Secret Tel Aviv_
 
@@ -336,24 +351,3 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 ---
 סה"כ: 6 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
-
-# דוח משרות יומי - 07/11/2026
-
-## Customer Success (1 משרות)
-
-1. **BlueCat** – [Manager, Customer Success Management](https://jobs.lever.co/bluecatnetworks/b354bb52-8199-4123-ad64-bb776528832c/apply)
-   _Lever_
-
-## Account Executive / Account Manager / Pre-Sales (3 משרות)
-
-1. **EliseAI** – [Mid Market Account Executive | Healthcare](https://www.linkedin.com/jobs/view/mid-market-account-executive-healthcare-at-eliseai-4485824252?gh_src=Israel+VC+Forum+job+board)
-   _LinkedIn_
-
-2. **General Dynamics Information Technology** – [EHR Training Solution Consultant](https://www.linkedin.com/jobs/view/ehr-training-solution-consultant-at-general-dynamics-information-technology-4482460165)
-   _LinkedIn_
-
-3. **Jobgether** – [Solutions Engineer](https://jobs.lever.co/jobgether/1d426885-e366-40eb-894e-291c56ac0fd9)
-   _Lever_
-
----
-סה"כ: 4 משרות חדשות
