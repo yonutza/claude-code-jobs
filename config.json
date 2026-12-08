@@ -44,6 +44,8 @@
     "ashby": ["honeybook", "redis", "unit", "moonactive", "finout"]
   },
   "jobify_pages": {
+    "enabled": false,
+    "disabled_reason": "2026-12-08: Jobify refuses Tavily Extract (Failed to fetch on every page). Jobify jobs come from the regular Tavily search instead.",
     "note": "Jobify role pages (all of Israel, plus Tel Aviv for the biggest roles), read daily via Tavily Extract. 5 pages = 1 Tavily credit. More role pages: jobify360.co.il/sitemap-roles.xml",
     "urls": [
       "https://jobify360.co.il/jobs/customer-success-manager",

@@ -53,7 +53,7 @@ SOURCE_DOMAINS = {
 # search of the whole global board - so they get no per-category Tavily
 # queries any more. They stay in the German/EdTech queries, which can surface
 # companies not on our list.
-NO_TAVILY_CATEGORY_QUERIES = {"greenhouse_lever", "jobify"}  # jobify: see fetch_jobify
+NO_TAVILY_CATEGORY_QUERIES = {"greenhouse_lever"}
 
 # Hebrew-language sites get an extra query per category with Hebrew titles.
 HEBREW_SOURCES = {"alljobs"}
@@ -72,8 +72,8 @@ def load_config():
 
 
 # Tavily free plan = 1,000 credits/month; advanced search costs 2. One query per
-# source+category (all terms OR-ed: 3 sources x 2 = 6) + 2 Hebrew AllJobs + 2
-# German + 1 EdTech = 11 queries (22 credits) + Jobify extract (~5) ~ 810/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
+# source+category (all terms OR-ed: 4 sources x 2 = 8) + 2 Hebrew AllJobs + 2
+# German + 1 EdTech = 13 queries/day ~ 780 credits/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
 TERMS_PER_QUERY = 10
 GERMAN_QUERIES = 2
 
@@ -302,7 +302,7 @@ def fetch_jobify(tavily, config, seen_ids):
     robots.txt allows these pages), then read the full page of each new,
     relevant-looking job so the model sees company/location/requirements."""
     cfg = config.get("jobify_pages", {})
-    if not config.get("sources", {}).get("jobify") or not cfg.get("urls"):
+    if not cfg.get("enabled") or not config.get("sources", {}).get("jobify") or not cfg.get("urls"):
         return []
     try:
         resp = tavily.extract(urls=cfg["urls"], extract_depth="basic")
