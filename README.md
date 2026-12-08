@@ -12,6 +12,26 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 08/12/2026
+
+## Customer Success (1 משרות)
+
+1. **Mize** – [Customer Success Manager](https://jobs.secrettelaviv.com/job/customer-success-manager-655)
+   _Secret Tel Aviv_
+
+## Account Executive / Account Manager / Pre-Sales (2 משרות)
+
+1. **AppHarbr** – [Presales Solution Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8933068)
+   _ישראל | AllJobs_
+
+2. **חברה לא ידועה** – [Account Executive](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931929)
+   _תל אביב - יפו | AllJobs_
+
+---
+סה"כ: 3 משרות חדשות
+
+_נבדקו 55 משרות חדשות. נפסלו: 1 כפילות, 20 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 15 מחוץ לישראל, 14 תפקיד לא רלוונטי._
+
 # דוח משרות יומי - 07/12/2026
 
 ## Customer Success (1 משרות)
@@ -334,27 +354,6 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 3. **Jobgether** – [Solutions Engineer](https://jobs.lever.co/jobgether/1d426885-e366-40eb-894e-291c56ac0fd9)
    _Lever_
-
----
-סה"כ: 4 משרות חדשות
-
-# דוח משרות יומי - 06/11/2026
-
-## Customer Success (1 משרות)
-
-1. **BlueCat** – [Customer Success Manager](https://jobs.lever.co/bluecatnetworks/9d90378c-bf99-4a30-b2b0-28cde1e38114/apply)
-   _Lever_
-
-## Account Executive / Account Manager / Pre-Sales (3 משרות)
-
-1. **חברה לא ידועה** – [Account Executive - Enterprise Sector](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8887946)
-   _AllJobs_
-
-2. **Novee Security** – [Sales Engineer (US Southeast / Mid-Atlantic / LATAM)](https://www.linkedin.com/jobs/view/sales-engineer-us-southeast-mid-atlantic-latam-at-novee-security-4452944150)
-   _LinkedIn_
-
-3. **Block** – [SMB Account Executive](https://boards.greenhouse.io/block/jobs/5428440008)
-   _Greenhouse_
 
 ---
 סה"כ: 4 משרות חדשות
