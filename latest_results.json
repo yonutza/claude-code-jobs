@@ -1,20 +1,20 @@
 {
-  "run_date": "2026-12-08T13:13:20.657700",
+  "run_date": "2026-12-08T13:18:35.607025",
   "cs": [
     {
-      "url": "https://jobs.secrettelaviv.com/job/customer-success-manager-latam-spanish-speaker",
-      "company": "",
-      "title": "Customer Success Manager – LATAM (Spanish Speaker)",
+      "url": "https://jobs.secrettelaviv.com/job/technical-customer-success-6",
+      "company": "Eon",
+      "title": "Technical Customer Success",
       "location": "",
       "source": "Secret Tel Aviv",
-      "description": "מודעת Customer Success המיועדת לשוק LATAM ודורשת דובר/ת ספרדית כדי לתמוך בלקוחות אזוריים.",
+      "description": "תפקיד CSM טכני בחברת Eon המתמקדת בפלטפורמת הגנת נתונים עננית-מולדת (cloud-native).",
       "german": false,
       "physical_product": false,
       "europe_customers": false,
       "stable_growth": false,
       "excluded_background": false,
       "in_israel": true,
-      "id": "secret_tel_aviv_f11ebc468fef0a3c",
+      "id": "secret_tel_aviv_8625df6e567fc02c",
       "score": 0
     }
   ],

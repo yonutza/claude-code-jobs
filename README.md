@@ -16,6 +16,21 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
 
 ## Customer Success (1 משרות)
 
+1. **Eon** – [Technical Customer Success](https://jobs.secrettelaviv.com/job/technical-customer-success-6)
+   _Secret Tel Aviv_
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 1 משרות חדשות
+
+_נבדקו 63 משרות חדשות. נפסלו: 3 כפילות, 17 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 23 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
+# דוח משרות יומי - 08/12/2026
+
+## Customer Success (1 משרות)
+
 1. **חברה לא ידועה** – [Customer Success Manager – LATAM (Spanish Speaker)](https://jobs.secrettelaviv.com/job/customer-success-manager-latam-spanish-speaker)
    _Secret Tel Aviv_
 
@@ -324,30 +339,3 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 ---
 סה"כ: 8 משרות חדשות
-
-# דוח משרות יומי - 08/11/2026
-
-## Customer Success (1 משרות)
-
-1. **AllJobs** – [Technical Customer Success Manager](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8859776)
-   _תל אביב יפו | AllJobs_
-
-## Account Executive / Account Manager / Pre-Sales (5 משרות)
-
-1. **BillionToOne** – [Strategic Account Manager](https://boards.greenhouse.io/billiontoone/jobs/4747912005)
-   _Greenhouse_
-
-2. 🇩🇪 **AllJobs** – [Sales Account Manager](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8835446)
-   _הרצליה | AllJobs_
-
-3. **OPSWAT** – [Account Executive (Utilities)](https://boards.greenhouse.io/opswat/jobs/4625435005)
-   _Greenhouse_
-
-4. **Whereby** – [Strategic Account Manager](https://jobs.lever.co/whereby/b86f09d5-cafe-4030-9426-7344c8c1854a)
-   _Lever_
-
-5. **Jobgether** – [Solutions Engineer](https://jobs.lever.co/jobgether/1d426885-e366-40eb-894e-291c56ac0fd9/apply)
-   _Lever_
-
----
-סה"כ: 6 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
