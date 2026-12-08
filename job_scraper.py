@@ -198,9 +198,14 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict:
     drops = {k: 0 for k in DROP_REASON_LABELS}
     dropped_titles = {k: [] for k in DROP_REASON_LABELS}
 
+    dropped_jobs = []
+
     def drop(reason, job):
         drops[reason] += 1
-        dropped_titles[reason].append(f"{job.get('title', '')} @ {job.get('company', '')} [{job.get('location', '')}]")
+        dropped_titles[reason].append(f"{job.get('title', '')} @ {job.get('company', '')} "
+                                      f"[{job.get('location', '')}] {job.get('url', '')}")
+        dropped_jobs.append({"reason": reason, **{k: job.get(k, "") for k in
+                             ("title", "company", "location", "source", "url")}})
 
     for job in raw_jobs:
         job_id = job.get("id") or make_job_id(
@@ -260,6 +265,7 @@ def process_jobs(raw_jobs: list[dict], seen_ids: set) -> dict:
             "checked": len(raw_jobs),
             "drops": drops,
             "dropped_titles": dropped_titles,
+            "dropped_jobs": dropped_jobs,
             "extra_matches": max(0, len(cs_jobs) - TARGET_COUNT) + max(0, len(ops_jobs) - TARGET_COUNT),
         },
     }
@@ -338,9 +344,38 @@ def format_report(results: dict[str, list[dict]]) -> str:
         lines.append("")
         lines.append(f"_נבדקו {stats['checked']} משרות חדשות"
                      + (f". נפסלו: {', '.join(parts)}" if parts else "") + "._")
+        if parts:
+            lines.append("_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_")
         if stats.get("extra_matches"):
             lines.append(f"_עוד {stats['extra_matches']} משרות מתאימות יופיעו בימים הבאים._")
     return "\n".join(lines)
+
+
+REJECTED_FILE = BASE_DIR / "rejected_jobs.md"
+
+
+def write_rejected(results: dict) -> None:
+    """Every job dropped in this run, with links, grouped by reason - so the
+    candidate can check for himself whether the filters are too strict.
+    Overwritten each run (today only)."""
+    stats = results.get("stats") or {}
+    jobs = stats.get("dropped_jobs", [])
+    lines = [f"# משרות שנפסלו - {datetime.now().strftime('%d/%m/%Y')}", "",
+             f"נבדקו {stats.get('checked', 0)} משרות חדשות, נפסלו {len(jobs)}.",
+             "הקובץ מתעדכן בכל סריקה ומציג רק את הסריקה האחרונה.", ""]
+    for reason, label in DROP_REASON_LABELS.items():
+        group = [j for j in jobs if j["reason"] == reason]
+        if not group:
+            continue
+        lines += [f"## {label} ({len(group)})", ""]
+        for i, j in enumerate(group, 1):
+            company = j["company"] or "חברה לא ידועה"
+            title = j["title"] or "(ללא כותרת)"
+            link = f"[{title}]({j['url']})" if j["url"] else title
+            meta = " | ".join(filter(None, [j["location"], j["source"]]))
+            lines.append(f"{i}. **{company}** – {link}" + (f"  \n   _{meta}_" if meta else ""))
+        lines.append("")
+    REJECTED_FILE.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def get_seen_ids() -> set:

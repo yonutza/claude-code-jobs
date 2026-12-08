@@ -43,6 +43,21 @@
     "lever": ["cloudinary"],
     "ashby": ["honeybook", "redis", "unit", "moonactive", "finout"]
   },
+  "jobify_pages": {
+    "note": "Jobify role pages (all of Israel, plus Tel Aviv for the biggest roles), read daily via Tavily Extract. 5 pages = 1 Tavily credit. More role pages: jobify360.co.il/sitemap-roles.xml",
+    "urls": [
+      "https://jobify360.co.il/jobs/customer-success-manager",
+      "https://jobify360.co.il/jobs/junior-customer-success-manager",
+      "https://jobify360.co.il/jobs/technical-customer-success-manager",
+      "https://jobify360.co.il/jobs/customer-success-manager/in/%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20-%20%D7%99%D7%A4%D7%95",
+      "https://jobify360.co.il/jobs/account-manager",
+      "https://jobify360.co.il/jobs/junior-account-manager",
+      "https://jobify360.co.il/jobs/account-manager/in/%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20-%20%D7%99%D7%A4%D7%95",
+      "https://jobify360.co.il/jobs/account-executive",
+      "https://jobify360.co.il/jobs/technical-account-manager",
+      "https://jobify360.co.il/jobs/presales-consultant"
+    ]
+  },
   "openai_models": {
     "note": "First model in this list that the OpenAI account can use is picked each run.",
     "preferred": ["gpt-5-mini", "gpt-4.1-mini", "gpt-4o"]

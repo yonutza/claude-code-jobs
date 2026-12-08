@@ -53,7 +53,7 @@ SOURCE_DOMAINS = {
 # search of the whole global board - so they get no per-category Tavily
 # queries any more. They stay in the German/EdTech queries, which can surface
 # companies not on our list.
-NO_TAVILY_CATEGORY_QUERIES = {"greenhouse_lever"}
+NO_TAVILY_CATEGORY_QUERIES = {"greenhouse_lever", "jobify"}  # jobify: see fetch_jobify
 
 # Hebrew-language sites get an extra query per category with Hebrew titles.
 HEBREW_SOURCES = {"alljobs"}
@@ -72,8 +72,8 @@ def load_config():
 
 
 # Tavily free plan = 1,000 credits/month; advanced search costs 2. One query per
-# source+category (all terms OR-ed: 4 sources x 2 = 8) + 2 Hebrew AllJobs + 2
-# German + 1 EdTech = 13 queries/day ~ 780 credits/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
+# source+category (all terms OR-ed: 3 sources x 2 = 6) + 2 Hebrew AllJobs + 2
+# German + 1 EdTech = 11 queries (22 credits) + Jobify extract (~5) ~ 810/month. Lower TERMS_PER_QUERY for more, narrower queries (costs more).
 TERMS_PER_QUERY = 10
 GERMAN_QUERIES = 2
 
@@ -286,6 +286,62 @@ def fetch_company_boards(config):
     hits = [h for h in hits if h["url"]]
     log(f"Company boards: {len(hits)} Israel CS/AE/pre-sales roles {per_board}")
     return hits
+
+
+JOBIFY_JOB_URL = re.compile(
+    r"\[([^\]\n]{3,160})\]\(((?:https://jobify360\.co\.il)?/jobs/[A-Za-z0-9_\-]+-(?:in|id|vip|emp))\)")
+JOBIFY_JSONLD_ITEM = re.compile(
+    r'"url"\s*:\s*"(https://jobify360\.co\.il/jobs/[A-Za-z0-9_\-]+-(?:in|id|vip|emp))"\s*,\s*"name"\s*:\s*"([^"]{3,160})"')
+JOBIFY_DETAIL_CAP = 15  # job pages read per day (5 pages = 1 Tavily credit)
+
+
+def fetch_jobify(tavily, config, seen_ids):
+    """Jobify's role pages ("Customer Success Manager" etc.) list its current
+    jobs for that role - far more than the ~20 random Jobify pages a web search
+    returns. Read through Tavily Extract (Tavily's own crawler; Jobify's
+    robots.txt allows these pages), then read the full page of each new,
+    relevant-looking job so the model sees company/location/requirements."""
+    cfg = config.get("jobify_pages", {})
+    if not config.get("sources", {}).get("jobify") or not cfg.get("urls"):
+        return []
+    try:
+        resp = tavily.extract(urls=cfg["urls"], extract_depth="basic")
+    except Exception as e:
+        log(f"Jobify role pages: Tavily extract failed: {e}")
+        return []
+
+    found = {}
+    for page in resp.get("results", []):
+        content = page.get("raw_content") or ""
+        n_before = len(found)
+        for title, url in JOBIFY_JOB_URL.findall(content):
+            found.setdefault(url if url.startswith("http") else "https://jobify360.co.il" + url, title.strip())
+        for url, title in JOBIFY_JSONLD_ITEM.findall(content):
+            found.setdefault(url, title.strip())
+        log(f"Jobify page {page.get('url')}: {len(found) - n_before} jobs "
+            f"(content {len(content)} chars)")
+        if len(found) == n_before:
+            log(f"  content sample: {content[:600]!r}")
+    for f in resp.get("failed_results", []):
+        log(f"Jobify page failed: {f}")
+
+    candidates = [(u, t) for u, t in found.items()
+                  if stable_id("jobify", u) not in seen_ids
+                  and js.classify_job(t) is not None and not js.is_senior(t)]
+    log(f"Jobify: {len(found)} jobs listed, {len(candidates)} new and relevant-looking")
+    candidates = candidates[:JOBIFY_DETAIL_CAP]
+    if not candidates:
+        return []
+
+    details = {}
+    try:
+        dresp = tavily.extract(urls=[u for u, _ in candidates], extract_depth="basic")
+        details = {r.get("url"): r.get("raw_content") or "" for r in dresp.get("results", [])}
+    except Exception as e:
+        log(f"Jobify job pages: Tavily extract failed ({e}) - using titles only.")
+
+    return [{"url": u, "title": t, "content": details.get(u, "")[:2500], "source_key": "jobify"}
+            for u, t in candidates]
 
 
 EXTRACTION_PROMPT = """\
@@ -521,8 +577,11 @@ def main():
         # results and the later retry attempts skip instead of trying again.
         log("All Tavily queries and company boards failed - aborting without recording a scan.")
         sys.exit(1)
+    jobify_hits = fetch_jobify(tavily, config, js.get_seen_ids())
     known_urls = {h["url"] for h in hits}
-    hits += [h for h in board_hits if h["url"] not in known_urls]
+    for extra in (board_hits, jobify_hits):
+        hits += [h for h in extra if h["url"] not in known_urls]
+        known_urls |= {h["url"] for h in extra}
     structured_by_url = {h["url"]: h["structured"] for h in board_hits}
     model = pick_model(openai_client, config)
     log(f"Using OpenAI model: {model}")
@@ -581,6 +640,7 @@ def main():
 
     js.update_seen(results, extra_ids=closed_ids)
     js.save_results(results)
+    js.write_rejected(results)
     write_readme(results)
 
     total = len(results["cs"]) + len(results["operations"])
