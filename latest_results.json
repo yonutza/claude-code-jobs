@@ -1,22 +1,87 @@
 {
-  "run_date": "2026-12-08T13:18:35.607025",
+  "run_date": "2026-12-09T17:21:43.003179",
   "cs": [
     {
-      "url": "https://jobs.secrettelaviv.com/job/technical-customer-success-6",
-      "company": "Eon",
-      "title": "Technical Customer Success",
+      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934604",
+      "company": "",
+      "title": "Onboarding Manager- Mid Market & Enterprise team",
       "location": "",
-      "source": "Secret Tel Aviv",
-      "description": "תפקיד CSM טכני בחברת Eon המתמקדת בפלטפורמת הגנת נתונים עננית-מולדת (cloud-native).",
+      "source": "AllJobs",
+      "description": "משרה בתחום הצלחת לקוחות ואופטימיזציית תהליכי האונבורדינג ללקוחות Mid Market ו-Enterprise.",
       "german": false,
       "physical_product": false,
       "europe_customers": false,
       "stable_growth": false,
       "excluded_background": false,
       "in_israel": true,
-      "id": "secret_tel_aviv_8625df6e567fc02c",
+      "id": "alljobs_e1085724f1e8c0a6",
+      "score": 0
+    },
+    {
+      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934840",
+      "company": "SQ מקבוצת מטריקס",
+      "title": "מנהל/ת תיקי לקוחות Customer Success",
+      "location": "",
+      "source": "AllJobs",
+      "description": "משרה בחברת מחקר וייעוץ (קבוצת מטריקס) לניהול תיקי לקוחות ועבודה מול לקוחות מובילים במגוון מגזרים.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "alljobs_c06edd6a792252ba",
+      "score": 0
+    },
+    {
+      "url": "https://jobs.secrettelaviv.com/job/customer-success-manager-544",
+      "company": "",
+      "title": "Customer Success manager (Hybrid)",
+      "location": "Israel",
+      "source": "Secret Tel Aviv",
+      "description": "משרת Customer Success היברידית הממוקמת בישראל (פרטים בתיאור המשרה באתר).",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "secret_tel_aviv_e628035ffd085f4a",
       "score": 0
     }
   ],
-  "operations": []
+  "operations": [
+    {
+      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931492",
+      "company": "AppHarbr / GeoEdge (מאחוריה)",
+      "title": "Presales Engineer",
+      "location": "תל אביב יפו",
+      "source": "AllJobs",
+      "description": "מהנדס/ת פרסיילס טכני לעבודה מול מוצרי אבטחת פרסום ופתרונות AI/Enterprise, כולל נסיעות בינלאומיות.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": true,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "alljobs_d5a1a60154dbc7ad",
+      "score": 1
+    },
+    {
+      "url": "https://jobify360.co.il/jobs/8876471-aj",
+      "company": "AllJobs",
+      "title": "מנהל/ת תיקי לקוחות אסטרטגיים ב-ALLJOBS",
+      "location": "",
+      "source": "Jobify",
+      "description": "תפקיד שטח בניהול תיקי לקוחות אסטרטגיים בחברת מדיה ופרסום מובילה בישראל עם רכב צמוד ובונוסים.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "jobify_cc9a603d8193bb5e",
+      "score": 0
+    }
+  ]
 }

@@ -12,6 +12,33 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 09/12/2026
+
+## Customer Success (3 משרות)
+
+1. **חברה לא ידועה** – [Onboarding Manager- Mid Market & Enterprise team](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934604)
+   _AllJobs_
+
+2. **SQ מקבוצת מטריקס** – [מנהל/ת תיקי לקוחות Customer Success](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934840)
+   _AllJobs_
+
+3. **חברה לא ידועה** – [Customer Success manager (Hybrid)](https://jobs.secrettelaviv.com/job/customer-success-manager-544)
+   _Israel | Secret Tel Aviv_
+
+## Account Executive / Account Manager / Pre-Sales (2 משרות)
+
+1. **AppHarbr / GeoEdge (מאחוריה)** – [Presales Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931492)
+   _תל אביב יפו | AllJobs_
+
+2. **AllJobs** – [מנהל/ת תיקי לקוחות אסטרטגיים ב-ALLJOBS](https://jobify360.co.il/jobs/8876471-aj)
+   _Jobify_
+
+---
+סה"כ: 5 משרות חדשות
+
+_נבדקו 60 משרות חדשות. נפסלו: 1 כפילות, 17 בכירות, 1 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 19 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 08/12/2026
 
 ## Customer Success (1 משרות)
@@ -306,36 +333,3 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 ---
 סה"כ: 0 משרות חדשות
-
-# דוח משרות יומי - 09/11/2026
-
-## Customer Success (5 משרות)
-
-1. **Kenko AI** – [Customer Success Manager](https://jobs.lever.co/kenko/970b5c5f-ef8f-4b1a-b968-a49bd2baeb7d)
-   _Lever_
-
-2. **Gridware** – [Customer Success Manager](https://jobs.lever.co/gridware/00572483-8262-47cd-8b42-2f9879832827)
-   _Lever_
-
-3. **Tusker** – [Manager of Customer Success](https://jobs.lever.co/tusker/f1cf012f-c0b4-4038-affa-9633d1620a86)
-   _Lever_
-
-4. **Magnet Forensics** – [Manager, Customer Success](https://jobs.lever.co/magnetforensics/79dd6472-d26d-411a-b5d5-9015ed3408d0)
-   _Lever_
-
-5. **Fours** – [Customer Success Manager - Enterprise](https://jobs.lever.co/fours/de8f81f7-f16d-4449-b668-a3a54a1288bc)
-   _Lever_
-
-## Account Executive / Account Manager / Pre-Sales (3 משרות)
-
-1. **Ambi Robotics** – [Solutions Engineer](https://jobs.lever.co/ambirobotics/0b3bbc91-6cfa-4718-b3c1-1da6055ff57e)
-   _Lever_
-
-2. **CI Azumano** – [Strategic Account Manager](https://boards.greenhouse.io/ciazumano/jobs/4747600005)
-   _Greenhouse_
-
-3. **Lightcast** – [Sales Solutions Engineer - 1079](https://jobs.lever.co/economicmodeling/937c703c-975e-441e-8a50-c453138edf16)
-   _Lever_
-
----
-סה"כ: 8 משרות חדשות
