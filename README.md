@@ -12,6 +12,21 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 10/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (1 משרות)
+
+1. **DoiT International / Attribute** – [Account Executive, Strategic Deals - Attribute™, EMEA (Israel office)](https://job-boards.greenhouse.io/doitintl/jobs/8178437003)
+   _Tel Aviv, Israel (also remote EU options) | Greenhouse_
+
+---
+סה"כ: 1 משרות חדשות
+
+_נבדקו 58 משרות חדשות. נפסלו: 14 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 16 מחוץ לישראל, 3 מיקום, 17 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 09/12/2026
 
 ## Customer Success (3 משרות)
@@ -324,12 +339,3 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 ---
 סה"כ: 18 משרות חדשות
-
-# דוח משרות יומי - 10/11/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager / Pre-Sales (0 משרות)
-
----
-סה"כ: 0 משרות חדשות

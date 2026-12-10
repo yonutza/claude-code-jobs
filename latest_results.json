@@ -1,87 +1,22 @@
 {
-  "run_date": "2026-12-09T17:21:43.003179",
-  "cs": [
-    {
-      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934604",
-      "company": "",
-      "title": "Onboarding Manager- Mid Market & Enterprise team",
-      "location": "",
-      "source": "AllJobs",
-      "description": "משרה בתחום הצלחת לקוחות ואופטימיזציית תהליכי האונבורדינג ללקוחות Mid Market ו-Enterprise.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": false,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "alljobs_e1085724f1e8c0a6",
-      "score": 0
-    },
-    {
-      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934840",
-      "company": "SQ מקבוצת מטריקס",
-      "title": "מנהל/ת תיקי לקוחות Customer Success",
-      "location": "",
-      "source": "AllJobs",
-      "description": "משרה בחברת מחקר וייעוץ (קבוצת מטריקס) לניהול תיקי לקוחות ועבודה מול לקוחות מובילים במגוון מגזרים.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": false,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "alljobs_c06edd6a792252ba",
-      "score": 0
-    },
-    {
-      "url": "https://jobs.secrettelaviv.com/job/customer-success-manager-544",
-      "company": "",
-      "title": "Customer Success manager (Hybrid)",
-      "location": "Israel",
-      "source": "Secret Tel Aviv",
-      "description": "משרת Customer Success היברידית הממוקמת בישראל (פרטים בתיאור המשרה באתר).",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": false,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "secret_tel_aviv_e628035ffd085f4a",
-      "score": 0
-    }
-  ],
+  "run_date": "2026-12-10T00:26:37.135344",
+  "cs": [],
   "operations": [
     {
-      "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931492",
-      "company": "AppHarbr / GeoEdge (מאחוריה)",
-      "title": "Presales Engineer",
-      "location": "תל אביב יפו",
-      "source": "AllJobs",
-      "description": "מהנדס/ת פרסיילס טכני לעבודה מול מוצרי אבטחת פרסום ופתרונות AI/Enterprise, כולל נסיעות בינלאומיות.",
+      "url": "https://job-boards.greenhouse.io/doitintl/jobs/8178437003",
+      "company": "DoiT International / Attribute",
+      "title": "Account Executive, Strategic Deals - Attribute™, EMEA (Israel office)",
+      "location": "Tel Aviv, Israel (also remote EU options)",
+      "source": "Greenhouse",
+      "description": "משרת Account Executive לאזור EMEA בחברת DoiT/Attribute עם בסיס משרדי בתל אביב ואפשרות מרחוק ממדינות אירופאיות.",
       "german": false,
       "physical_product": false,
-      "europe_customers": false,
+      "europe_customers": true,
       "stable_growth": true,
       "excluded_background": false,
       "in_israel": true,
-      "id": "alljobs_d5a1a60154dbc7ad",
-      "score": 1
-    },
-    {
-      "url": "https://jobify360.co.il/jobs/8876471-aj",
-      "company": "AllJobs",
-      "title": "מנהל/ת תיקי לקוחות אסטרטגיים ב-ALLJOBS",
-      "location": "",
-      "source": "Jobify",
-      "description": "תפקיד שטח בניהול תיקי לקוחות אסטרטגיים בחברת מדיה ופרסום מובילה בישראל עם רכב צמוד ובונוסים.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": false,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "jobify_cc9a603d8193bb5e",
-      "score": 0
+      "id": "greenhouse_lever_243c0b90f4484edb",
+      "score": 2
     }
   ]
 }
