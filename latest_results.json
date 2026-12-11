@@ -1,22 +1,22 @@
 {
-  "run_date": "2026-12-10T00:26:37.135344",
-  "cs": [],
-  "operations": [
+  "run_date": "2026-12-11T00:46:26.285131",
+  "cs": [
     {
-      "url": "https://job-boards.greenhouse.io/doitintl/jobs/8178437003",
-      "company": "DoiT International / Attribute",
-      "title": "Account Executive, Strategic Deals - Attribute™, EMEA (Israel office)",
-      "location": "Tel Aviv, Israel (also remote EU options)",
+      "url": "https://job-boards.greenhouse.io/doitintl/jobs/8220749003",
+      "company": "DoiT International (PerfectScale)",
+      "title": "Customer Success Manager, PerfectScale",
+      "location": "Remote (open to candidates in Israel, UK, Netherlands, Estonia, Sweden, Spain)",
       "source": "Greenhouse",
-      "description": "משרת Account Executive לאזור EMEA בחברת DoiT/Attribute עם בסיס משרדי בתל אביב ואפשרות מרחוק ממדינות אירופאיות.",
+      "description": "מנהל/ת הצלחת לקוחות לענן שיעבוד עם צוותים טכניים ומסחרי כדי ליישם פתרונות PerfectScale ללקוחות ענן.",
       "german": false,
       "physical_product": false,
       "europe_customers": true,
-      "stable_growth": true,
+      "stable_growth": false,
       "excluded_background": false,
       "in_israel": true,
-      "id": "greenhouse_lever_243c0b90f4484edb",
-      "score": 2
+      "id": "greenhouse_lever_71dfd9826b891fbe",
+      "score": 1
     }
-  ]
+  ],
+  "operations": []
 }
