@@ -1,22 +1,5 @@
 {
-  "run_date": "2026-12-11T00:46:26.285131",
-  "cs": [
-    {
-      "url": "https://job-boards.greenhouse.io/doitintl/jobs/8220749003",
-      "company": "DoiT International (PerfectScale)",
-      "title": "Customer Success Manager, PerfectScale",
-      "location": "Remote (open to candidates in Israel, UK, Netherlands, Estonia, Sweden, Spain)",
-      "source": "Greenhouse",
-      "description": "מנהל/ת הצלחת לקוחות לענן שיעבוד עם צוותים טכניים ומסחרי כדי ליישם פתרונות PerfectScale ללקוחות ענן.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": true,
-      "stable_growth": false,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "greenhouse_lever_71dfd9826b891fbe",
-      "score": 1
-    }
-  ],
+  "run_date": "2026-12-12T00:54:55.588188",
+  "cs": [],
   "operations": []
 }
