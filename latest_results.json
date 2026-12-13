@@ -1,5 +1,71 @@
 {
-  "run_date": "2026-12-12T00:54:55.588188",
-  "cs": [],
-  "operations": []
+  "run_date": "2026-12-13T01:39:46.121064",
+  "cs": [
+    {
+      "url": "https://jobify360.co.il/jobs/4493412888-in",
+      "company": "PalWallet",
+      "title": "Customer Success Manager – Fintech & Payments",
+      "location": "Ramat Gan, Israel",
+      "source": "Jobify",
+      "description": "ניהול הצלחת לקוחות בתחום הפינטק והתשלומים בחברת PalWallet.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "jobify_7333597fb9fa28c1",
+      "score": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/justplay-jobs-worldwide?f_C=69769203",
+      "company": "Justplay",
+      "title": "Customer Success Manager Enterprise",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "source": "LinkedIn",
+      "description": "ניהול קשרי לקוחות ארגוניים בחברת Justplay בתל אביב.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "linkedin_def38848150e32c2",
+      "score": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/snipki-die-ki-enablement-company-jobs-worldwide",
+      "company": "Snipki",
+      "title": "Customer Success Specialist",
+      "location": "Tel Aviv District, Israel",
+      "source": "LinkedIn",
+      "description": "תפקיד התמיכה וההצלחה של הלקוחות בחברת Snipki בתחום הבינה המלאכותית.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "linkedin_73f62b19fb685169",
+      "score": 0
+    }
+  ],
+  "operations": [
+    {
+      "url": "https://jobify360.co.il/jobs/4493843450-in",
+      "company": "",
+      "title": "Account Manager, Spanish Desk",
+      "location": "",
+      "source": "Jobify",
+      "description": "ניהול חשבונות עם דגש על שוק דובר ספרדית, תפקיד במשרה מלאה.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "jobify_23f158220eef1900",
+      "score": 0
+    }
+  ]
 }
