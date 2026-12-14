@@ -12,6 +12,33 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 14/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (5 משרות)
+
+1. **Riskified** – [Account Manager](https://www.linkedin.com/jobs/view/account-manager-at-riskified-4496909854?refId=f7MgeL8l6HPeOTIGCKWrVg%3D%3D&trackingId=Xslv4EgyDOCssJawPZGKGg%3D%3D)
+   _Israel | LinkedIn_
+
+2. **PointFive** – [Enterprise Customer Account Manager](https://www.linkedin.com/jobs/view/enterprise-customer-account-manager-at-pointfive-4500604000)
+   _Tel Aviv | LinkedIn_
+
+3. **קבוצת אוטו שי** – [מנהל/ת תיקי לקוחות ליסינג תפעולי](https://jobify360.co.il/jobs/35351289-dr)
+   _Jobify_
+
+4. **חברה לא ידועה** – [מנהל/ת תיקי לקוחות דובר/ת רוסית](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8901661)
+   _נתניה | AllJobs_
+
+5. **REDLattice, Inc.** – [Technical Account Manager](https://www.linkedin.com/jobs/view/technical-account-manager-at-redlattice-inc-4500162005)
+   _Tel Aviv | LinkedIn_
+
+---
+סה"כ: 5 משרות חדשות
+
+_נבדקו 87 משרות חדשות. נפסלו: 24 בכירות, 7 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 18 מחוץ לישראל, 2 מיקום, 31 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 13/12/2026
 
 ## Customer Success (3 משרות)
@@ -285,21 +312,3 @@ _עוד 1 משרות מתאימות יופיעו בימים הבאים._
 
 ---
 סה"כ: 2 משרות חדשות
-
-# דוח משרות יומי - 03/12/2026
-
-## Customer Success (1 משרות)
-
-1. **Dots** – [Customer Success Specialist](https://www.linkedin.com/jobs/view/4492610485)
-   _Tel Aviv District, Israel | LinkedIn_
-
-## Account Executive / Account Manager / Pre-Sales (2 משרות)
-
-1. **Jobgether** – [Account Executive, SMB | Nordics](https://jobs.lever.co/jobgether/c97c5794-fc2d-4620-a330-7511eca6f4d1)
-   _Lever_
-
-2. **Cloudinary** – [Account Manager - (Digital Accounts EMEA)](https://jobs.lever.co/cloudinary/b82a7907-b582-4f22-9ba0-9a2506a26e15)
-   _Lever_
-
----
-סה"כ: 3 משרות חדשות
