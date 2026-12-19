@@ -12,6 +12,39 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 19/12/2026
+
+## Customer Success (1 משרות)
+
+1. 🇩🇪 **Roomten** – [Customer Success Manager: German Speaking](https://www.linkedin.com/jobs/roomten-jobs-worldwide?f_C=2744521)
+   _Tel Aviv District, Israel | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (6 משרות)
+
+1. **Loora** – [Account Executive](https://jobify360.co.il/jobs/4484175349-in)
+   _Israel | Jobify_
+
+2. **חברה לא ידועה** – [AWS Cloud Presale Solution Architect](https://jobs.secrettelaviv.com/job/aws-cloud-presale-solution-architect)
+   _Secret Tel Aviv_
+
+3. **חברה לא ידועה** – [Technical Account Manager](https://jobify360.co.il/jobs/8915723-vip)
+   _Jobify_
+
+4. **Attribute™** – [Account Executive - Attribute™, Israel & APAC](https://jobify360.co.il/jobs/4491329191-in)
+   _Tel Aviv | Jobify_
+
+5. **חברה לא ידועה** – [Account Executive](https://jobify360.co.il/jobs/4488286899-in)
+   _Israel | Jobify_
+
+6. **Base44** – [Enterprise Account Executive - Base44](https://jobify360.co.il/jobs/135_744000161860850-emp)
+   _Jobify_
+
+---
+סה"כ: 7 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
+
+_נבדקו 82 משרות חדשות. נפסלו: 4 כפילות, 19 בכירות, 11 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 21 מחוץ לישראל, 1 מיקום, 19 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 18/12/2026
 
 ## Customer Success (2 משרות)
@@ -304,32 +337,3 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 3 משרות חדשות
 
 _נבדקו 55 משרות חדשות. נפסלו: 1 כפילות, 20 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 15 מחוץ לישראל, 14 תפקיד לא רלוונטי._
-
-# דוח משרות יומי - 07/12/2026
-
-## Customer Success (1 משרות)
-
-1. **חברה לא ידועה** – [Customer Success Team Leader](https://jobify360.co.il/jobs/21_7350-emp)
-   _Jobify_
-
-## Account Executive / Account Manager / Pre-Sales (5 משרות)
-
-1. **GenScript Biotech** – [Sales Account Manager, Israel](https://jobify360.co.il/jobs/4468486816-in)
-   _Israel | Jobify_
-
-2. **Cymulate** – [Technical Account Manager](https://job-boards.eu.greenhouse.io/cymulate/jobs/4953985101)
-   _Israel | Greenhouse_
-
-3. **חברה לא ידועה** – [Customer Solutions Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931923)
-   _AllJobs_
-
-4. **חברה לא ידועה** – [מנהל/ת תיקי לקוחות B2B (מדפסות / ערוצי הפצה)](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906446)
-   _יבנה / תל אביב-יפו / פתח תקווה / הוד השרון / הרצליה / רעננה | AllJobs_
-
-5. **חברה לא ידועה** – [Strategic Partner Manager, Sellside (Hebrew, English)](https://jobify360.co.il/jobs/4491180752-in)
-   _Jobify_
-
----
-סה"כ: 6 משרות חדשות
-
-_נבדקו 61 משרות חדשות. נפסלו: 2 כפילות, 18 בכירות, 4 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 12 מחוץ לישראל, 18 תפקיד לא רלוונטי._
