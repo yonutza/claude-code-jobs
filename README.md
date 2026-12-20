@@ -12,6 +12,42 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 20/12/2026
+
+## Customer Success (3 משרות)
+
+1. **AppSamurai** – [Customer Success Manager - EMEA](https://jobs.lever.co/appsamurai/abfb37f9-2ce2-4dbb-9774-8336eda93149?lever-source=employbl)
+   _Remote | Lever_
+
+2. **Apter** – [Customer Success Manager](https://www.linkedin.com/jobs/apter-jobs-worldwide?f_C=10586236)
+   _Tel Aviv-Yafo, Tel Aviv District, Israel | LinkedIn_
+
+3. **Makif Dalet Ashdod** – [Account Manager & Customer Success Manager](https://www.linkedin.com/jobs/makif-dalet-ashdod-jobs-worldwide?f_C=82169465)
+   _Tel Aviv District, Israel | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (5 משרות)
+
+1. **Commit** – [Founding Account Executive- Israel](https://www.linkedin.com/jobs/view/founding-account-executive-israel-at-commit-4498147743)
+   _Petah Tikva, Center District, Israel | LinkedIn_
+
+2. **金佰利** – [Key Account Executive (Management Trainee)](https://www.linkedin.com/jobs/%E9%87%91%E4%BD%B0%E5%88%A9-jobs-worldwide)
+   _North District, Israel | LinkedIn_
+
+3. **חברה לא ידועה** – [account executive](https://jobify360.co.il/jobs/8906651-vip)
+   _Jobify_
+
+4. **חברה לא ידועה** – [Sales Account Manager](https://jobify360.co.il/jobs/2782799-jk)
+   _Jobify_
+
+5. **חברה לא ידועה** – [Solutions Engineer](https://jobify360.co.il/jobs/7dfac290b6c5d2f5-id)
+   _Jobify_
+
+---
+סה"כ: 8 משרות חדשות
+
+_נבדקו 66 משרות חדשות. נפסלו: 1 כפילות, 13 בכירות, 10 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 12 מחוץ לישראל, 2 מיקום, 20 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 19/12/2026
 
 ## Customer Success (1 משרות)
@@ -317,23 +353,3 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 
 _נבדקו 50 משרות חדשות. נפסלו: 1 כפילות, 11 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 5 מיקום, 7 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 08/12/2026
-
-## Customer Success (1 משרות)
-
-1. **Mize** – [Customer Success Manager](https://jobs.secrettelaviv.com/job/customer-success-manager-655)
-   _Secret Tel Aviv_
-
-## Account Executive / Account Manager / Pre-Sales (2 משרות)
-
-1. **AppHarbr** – [Presales Solution Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8933068)
-   _ישראל | AllJobs_
-
-2. **חברה לא ידועה** – [Account Executive](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931929)
-   _תל אביב - יפו | AllJobs_
-
----
-סה"כ: 3 משרות חדשות
-
-_נבדקו 55 משרות חדשות. נפסלו: 1 כפילות, 20 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 15 מחוץ לישראל, 14 תפקיד לא רלוונטי._
