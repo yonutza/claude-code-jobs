@@ -12,6 +12,27 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 21/12/2026
+
+## Customer Success (2 משרות)
+
+1. **חברה לא ידועה** – [Customer Success Specialist](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8947934)
+   _AllJobs_
+
+2. **Needabill** – [Account Executive / Product Support & Customer Success Executive](https://www.linkedin.com/jobs/needabill-jobs-worldwide?f_C=18225046)
+   _Tel Aviv District, Israel | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (1 משרות)
+
+1. **Automat-it** – [Account Executive](https://jobify360.co.il/jobs/8898133-vip)
+   _ישראל | Jobify_
+
+---
+סה"כ: 3 משרות חדשות
+
+_נבדקו 81 משרות חדשות. נפסלו: 1 כפילות, 22 בכירות, 12 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 17 מחוץ לישראל, 2 מיקום, 24 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 20/12/2026
 
 ## Customer Success (3 משרות)
@@ -337,19 +358,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 1 משרות חדשות
 
 _נבדקו 63 משרות חדשות. נפסלו: 3 כפילות, 17 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 23 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 08/12/2026
-
-## Customer Success (1 משרות)
-
-1. **חברה לא ידועה** – [Customer Success Manager – LATAM (Spanish Speaker)](https://jobs.secrettelaviv.com/job/customer-success-manager-latam-spanish-speaker)
-   _Secret Tel Aviv_
-
-## Account Executive / Account Manager / Pre-Sales (0 משרות)
-
----
-סה"כ: 1 משרות חדשות
-
-_נבדקו 50 משרות חדשות. נפסלו: 1 כפילות, 11 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 5 מיקום, 7 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
