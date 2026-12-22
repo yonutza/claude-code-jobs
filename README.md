@@ -12,6 +12,39 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 22/12/2026
+
+## Customer Success (3 משרות)
+
+1. **Yael Group** – [Cybersecurity Implementation Specialist](https://www.linkedin.com/jobs/view/cybersecurity-implementation-specialist-26279-at-yael-group-4502821790)
+   _Jerusalem | LinkedIn_
+
+2. **Motivosity** – [Customer Success Manager](https://www.linkedin.com/jobs/motivosity-jobs-worldwide?f_C=2867514)
+   _Ziona, Center District, Israel | LinkedIn_
+
+3. **Limy AI** – [Technical Customer Success Manager](https://www.linkedin.com/jobs/limy-ai-jobs-worldwide)
+   _LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (4 משרות)
+
+1. **Systematics** – [Sales Account Manager](https://jobify360.co.il/jobs/4493180399-in)
+   _Jobify_
+
+2. **Automat-it** – [Account Executive](https://jobs.secrettelaviv.com/job/account-executive-390)
+   _Tel Aviv | Secret Tel Aviv_
+
+3. **חברה לא ידועה** – [Channel Account Manager](https://jobs.secrettelaviv.com/job/channel-account-manager-5)
+   _Secret Tel Aviv_
+
+4. **Braze** – [Customer Account Executive, Strategic Enterprise](https://job-boards.greenhouse.io/braze/jobs/8285499-232)
+   _Greenhouse_
+
+---
+סה"כ: 7 משרות חדשות
+
+_נבדקו 69 משרות חדשות. נפסלו: 17 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 18 מחוץ לישראל, 20 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 21/12/2026
 
 ## Customer Success (2 משרות)
@@ -343,19 +376,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 5 משרות חדשות
 
 _נבדקו 60 משרות חדשות. נפסלו: 1 כפילות, 17 בכירות, 1 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 19 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 08/12/2026
-
-## Customer Success (1 משרות)
-
-1. **Eon** – [Technical Customer Success](https://jobs.secrettelaviv.com/job/technical-customer-success-6)
-   _Secret Tel Aviv_
-
-## Account Executive / Account Manager / Pre-Sales (0 משרות)
-
----
-סה"כ: 1 משרות חדשות
-
-_נבדקו 63 משרות חדשות. נפסלו: 3 כפילות, 17 בכירות, 2 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 23 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
