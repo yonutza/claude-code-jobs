@@ -12,6 +12,27 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 23/12/2026
+
+## Customer Success (2 משרות)
+
+1. **Yael Group** – [Digital Customer Experience Department Manager](https://www.linkedin.com/jobs/view/digital-customer-experience-department-manager-26295-at-yael-group-4503528139)
+   _ירושלים | LinkedIn_
+
+2. **Genesys** – [Customer Success Manager](https://www.linkedin.com/jobs/webgenesys-jobs-worldwide?f_C=2605712)
+   _תל אביב-יפו, ישראל | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (1 משרות)
+
+1. **AppHarbr** – [Presales Solution Engineer, AppHarbr](https://jobs.secrettelaviv.com/job/presales-solution-engineer-appharbr)
+   _Israel | Secret Tel Aviv_
+
+---
+סה"כ: 3 משרות חדשות
+
+_נבדקו 45 משרות חדשות. נפסלו: 10 בכירות, 7 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 13 מחוץ לישראל, 2 מיקום, 10 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 22/12/2026
 
 ## Customer Success (3 משרות)
@@ -349,31 +370,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 1 משרות חדשות
 
 _נבדקו 58 משרות חדשות. נפסלו: 14 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 16 מחוץ לישראל, 3 מיקום, 17 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 09/12/2026
-
-## Customer Success (3 משרות)
-
-1. **חברה לא ידועה** – [Onboarding Manager- Mid Market & Enterprise team](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934604)
-   _AllJobs_
-
-2. **SQ מקבוצת מטריקס** – [מנהל/ת תיקי לקוחות Customer Success](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934840)
-   _AllJobs_
-
-3. **חברה לא ידועה** – [Customer Success manager (Hybrid)](https://jobs.secrettelaviv.com/job/customer-success-manager-544)
-   _Israel | Secret Tel Aviv_
-
-## Account Executive / Account Manager / Pre-Sales (2 משרות)
-
-1. **AppHarbr / GeoEdge (מאחוריה)** – [Presales Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931492)
-   _תל אביב יפו | AllJobs_
-
-2. **AllJobs** – [מנהל/ת תיקי לקוחות אסטרטגיים ב-ALLJOBS](https://jobify360.co.il/jobs/8876471-aj)
-   _Jobify_
-
----
-סה"כ: 5 משרות חדשות
-
-_נבדקו 60 משרות חדשות. נפסלו: 1 כפילות, 17 בכירות, 1 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 19 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
