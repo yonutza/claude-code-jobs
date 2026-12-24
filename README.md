@@ -12,6 +12,30 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 24/12/2026
+
+## Customer Success (1 משרות)
+
+1. **Criticalpoint** – [Customer Success Manager, Exposure Management-EMEA Region-French Speaker](https://www.linkedin.com/jobs/criticalpoint-jobs-worldwide?f_C=2856210)
+   _תל אביב-יפו, מחוז תל אביב, ישראל | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (3 משרות)
+
+1. **Kaspersky** – [Enterprise Account Manager](https://www.linkedin.com/jobs/view/enterprise-account-manager-at-kaspersky-4504655841)
+   _ירושלים | LinkedIn_
+
+2. **NBS השמה בע״מ** – [מנהל/ת תיקי לקוחות B2B לתחום הליסניג](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8931790)
+   _גדרה, פתח תקווה, ירושלים, באר שבע | AllJobs_
+
+3. **Braze** – [Account Executive, Scale](https://job-boards.greenhouse.io/braze/jobs/8506442)
+   _Israel | Greenhouse_
+
+---
+סה"כ: 4 משרות חדשות
+
+_נבדקו 50 משרות חדשות. נפסלו: 12 בכירות, 4 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 16 מחוץ לישראל, 1 מיקום, 13 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 23/12/2026
 
 ## Customer Success (2 משרות)
@@ -355,19 +379,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 1 משרות חדשות
 
 _נבדקו 61 משרות חדשות. נפסלו: 20 בכירות, 1 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 10/12/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager / Pre-Sales (1 משרות)
-
-1. **DoiT International / Attribute** – [Account Executive, Strategic Deals - Attribute™, EMEA (Israel office)](https://job-boards.greenhouse.io/doitintl/jobs/8178437003)
-   _Tel Aviv, Israel (also remote EU options) | Greenhouse_
-
----
-סה"כ: 1 משרות חדשות
-
-_נבדקו 58 משרות חדשות. נפסלו: 14 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 16 מחוץ לישראל, 3 מיקום, 17 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
