@@ -12,6 +12,30 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 25/12/2026
+
+## Customer Success (1 משרות)
+
+1. **SQLink** – [רכז /ת הצלחת לקוחות (Customer Success) לסטארט-אפ צומח](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8920687)
+   _רחובות, נס ציונה, ראשון לציון, בת ים, חולון | AllJobs_
+
+## Account Executive / Account Manager / Pre-Sales (3 משרות)
+
+1. **Braze** – [Account Executive, Scale](http://job-boards.greenhouse.io/braze/jobs/8506442)
+   _Israel | Greenhouse_
+
+2. **חברה לא ידועה** – [Account Executive](https://jobify360.co.il/jobs/39344842-dr)
+   _Kfar Saba | Jobify_
+
+3. **חברה לא ידועה** – [מנהל תיקי לקוחות - מכירות של פעילויות טיסה חוויתיות](https://jobify360.co.il/jobs/4483969710-in)
+   _Jobify_
+
+---
+סה"כ: 4 משרות חדשות
+
+_נבדקו 49 משרות חדשות. נפסלו: 12 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 12 מחוץ לישראל, 1 מיקום, 14 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 24/12/2026
 
 ## Customer Success (1 משרות)
@@ -364,19 +388,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 0 משרות חדשות
 
 _נבדקו 74 משרות חדשות. נפסלו: 22 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 24 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 11/12/2026
-
-## Customer Success (1 משרות)
-
-1. **DoiT International (PerfectScale)** – [Customer Success Manager, PerfectScale](https://job-boards.greenhouse.io/doitintl/jobs/8220749003)
-   _Remote (open to candidates in Israel, UK, Netherlands, Estonia, Sweden, Spain) | Greenhouse_
-
-## Account Executive / Account Manager / Pre-Sales (0 משרות)
-
----
-סה"כ: 1 משרות חדשות
-
-_נבדקו 61 משרות חדשות. נפסלו: 20 בכירות, 1 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_

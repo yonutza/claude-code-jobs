@@ -1,91 +1,87 @@
-# משרות שנפסלו - 24/12/2026
+# משרות שנפסלו - 25/12/2026
 
-נבדקו 50 משרות חדשות, נפסלו 46.
+נבדקו 49 משרות חדשות, נפסלו 45.
 הקובץ מתעדכן בכל סריקה ומציג רק את הסריקה האחרונה.
 
 ## בכירות (12)
 
 1. **חברה לא ידועה** – [Head of Sales Business Development - EMEA Defense](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955315)  
    _AllJobs_
-2. **SQLink** – [Director of Customer Success Operations](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8920687)  
-   _חולון, נס ציונה, רחובות, ראשון לציון, בת ים | AllJobs_
+2. **חברה לא ידועה** – [Quantum Product Lead](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8936285)  
+   _תל אביב יפו | AllJobs_
 3. **Rysein** – [Director, Customer Onboarding](https://www.linkedin.com/jobs/view/director-customer-onboarding-at-rysein-4504565455)  
+   _United States | LinkedIn_
+4. **Emesent** – [Senior Software Engineer](https://www.linkedin.com/jobs/emesent-jobs-worldwide?f_C=18832536)  
    _LinkedIn_
-4. **Orca Software GmbH** – [Technical Lead (Fusion)](https://www.linkedin.com/jobs/orca-software-gmbh-jobs-worldwide?f_C=5870611)  
-   _מחוז תל אביב, ישראל | LinkedIn_
 5. **KPMG Israel** – [Capital Markets Compliance & Risk Lead | Senior Manager / Director](https://jobs.secrettelaviv.com/job/capital-markets-compliance-risk-lead-senior-manager-director)  
    _Israel | Secret Tel Aviv_
 6. **חברה לא ידועה** – [Senior Account Executive (US Market)](https://jobs.secrettelaviv.com/job/senior-account-executive-35)  
    _Secret Tel Aviv_
-7. **חברה לא ידועה** – [R&D Group Tech Lead](https://jobs.secrettelaviv.com/job/rd-group-tech-lead-3)  
-   _Israel | Secret Tel Aviv_
-8. **Taboola** – [Head of Product - Taboola News](https://jobs.secrettelaviv.com/job/head-of-product-taboola-news)  
+7. **Taboola** – [Head of Product -Taboola News](https://jobs.secrettelaviv.com/job/head-of-product-taboola-news)  
    _Secret Tel Aviv_
-9. **Payoneer** – [Director of Product Management - MIS](https://jobify360.co.il/jobs/4489622454-in)  
+8. **חברה לא ידועה** – [senior solutions engineer](https://jobify360.co.il/jobs/8912405-vip)  
    _Jobify_
-10. **Tipalti** – [Senior Bookkeeper](https://jobify360.co.il/jobs/4491246059-in)  
+9. **חברה לא ידועה** – [Director of Product Manegement - MIS](https://jobify360.co.il/jobs/4489622454-in)  
+   _Jobify_
+10. **Nexa** – [Senior Database Solutions Architect – Presales & Business](https://jobify360.co.il/jobs/4490886608-in)  
    _Israel | Jobify_
-11. **חברה לא ידועה** – [Senior Backend Engineer](https://jobify360.co.il/jobs/4504000548-in)  
-   _Jobify_
-12. **Alma Labs** – [Director, K–12 Sales - East Coast](https://www.linkedin.com/jobs/view/director-k%E2%80%9312-sales-east-coast-at-alma-labs-4497532212)  
-   _New York, NY | LinkedIn_
-
-## דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות) (4)
-
-1. **חברה לא ידועה** – [Sales Engineer](https://www.linkedin.com/jobs/sales-engineer-jobs-arkansas)  
-   _Arkansas, USA | LinkedIn_
-2. **KPMG Israel** – [GenAI Engineer](https://jobs.secrettelaviv.com/job/genai-engineer)  
-   _Israel | Secret Tel Aviv_
-3. **חברה לא ידועה** – [R&D Group Manager, CLM](https://jobs.secrettelaviv.com/job/rd-group-manager-clm)  
+11. **HiBob** – [Backend Tech Lead – AI Platform](https://www.linkedin.com/jobs/helloboss-ai-native-talent-infrastructure-jobs-worldwide)  
+   _Tel Aviv-Yafo, Tel Aviv District, Israel | LinkedIn_
+12. **Pango** – [AI Lead](https://jobs.secrettelaviv.com/job/ai-lead-2)  
    _Secret Tel Aviv_
-4. **CPA firm** – [Corporate Client Manager](https://jobify360.co.il/jobs/4484361513-in)  
+
+## דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות) (6)
+
+1. **KPMG** – [Banking & Financial Regulation Manager](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8930703)  
+   _AllJobs_
+2. **Casap** – [Engineering Manager, Integrations](https://www.linkedin.com/jobs/view/engineering-manager-integrations-at-casap-4488116449)  
+   _New York, NY | LinkedIn_
+3. **KPMG Israel** – [GenAI Engineer](https://jobs.secrettelaviv.com/job/genai-engineer)  
+   _Israel | Secret Tel Aviv_
+4. **חברה לא ידועה** – [R&D Group Manager, CLM](https://jobs.secrettelaviv.com/job/rd-group-manager-clm)  
+   _Secret Tel Aviv_
+5. **Jobify** – [technical Support Engineer](https://jobify360.co.il/jobs/8895365-vip)  
+   _Israel | Jobify_
+6. **CPA firm** – [Corporate Client Manager](https://jobify360.co.il/jobs/4484361513-in)  
    _Tel Aviv | Jobify_
 
-## מחוץ לישראל (16)
+## מחוץ לישראל (12)
 
 1. **Qualifyze** – [Junior Customer Success Manager](https://www.linkedin.com/jobs/view/customer-success-manager-at-qualifyze-4499358378)  
-   _Jersey City, NJ, USA | LinkedIn_
-2. **EvenUp** – [Customer Success Manager, Mid-Market](https://www.linkedin.com/jobs/view/customer-success-manager-mid-market-at-evenup-4502482427)  
+   _Jersey City, NJ | LinkedIn_
+2. **Authenticom** – [USA - MANAGER OF CUSTOMER SUCCESS](https://www.linkedin.com/jobs/view/usa-manager-of-customer-success-at-authenticom-4501937325)  
    _United States | LinkedIn_
-3. **Irx Global LLC** – [(ללא כותרת)](https://www.linkedin.com/jobs/irx-global-llc-jobs-worldwide?f_C=106621813)  
-   _LinkedIn_
-4. **Master 2 Intelligence Artificielle Et Droit** – [(ללא כותרת)](https://www.linkedin.com/jobs/master-2-intelligence-artificielle-et-droit-jobs-worldwide?f_C=146950152)  
-   _LinkedIn_
-5. **Lumana** – [Inside Sales Manager](https://www.linkedin.com/jobs/view/inside-sales-manager-at-lumana-4503446396)  
-   _New York, NY, USA | LinkedIn_
-6. **MazeBolt** – [Enterprise Account Executive, Americas](https://www.linkedin.com/jobs/view/enterprise-account-executive-americas-at-mazebolt-4503678736)  
+3. **Lumana** – [Inside Sales Manager](https://www.linkedin.com/jobs/view/inside-sales-manager-at-lumana-4503446396)  
    _New York, NY | LinkedIn_
-7. **Emesent** – [Various Roles](https://www.linkedin.com/jobs/emesent-jobs-worldwide?f_C=18832536)  
+4. **MazeBolt** – [Enterprise Account Executive, Americas](https://www.linkedin.com/jobs/view/enterprise-account-executive-americas-at-mazebolt-4503678736)  
+   _New York, NY | LinkedIn_
+5. **Contify** – [Associate Product Manager](https://www.linkedin.com/jobs/contify-jobs-worldwide?f_C=399054)  
    _LinkedIn_
-8. **Yavendio** – [Various Roles](https://www.linkedin.com/jobs/yavendio-jobs-worldwide)  
-   _LinkedIn_
-9. **Samsara** – [Customer Success Account Manager, Mid-Market - German - Remote - Germany](https://boards.greenhouse.io/samsara/jobs/8417005)  
-   _Germany (Remote) | Greenhouse_
-10. **Samsara** – [Customer Success Account Manager, Digital - German - Remote - Germany](https://boards.greenhouse.io/samsara/jobs/8417008)  
-   _Germany (Remote) | Greenhouse_
-11. **Coursera** – [Various Jobs](https://job-boards.greenhouse.io/coursera/jobs/6264253004)  
-   _Greenhouse_
-12. **MediaForce** – [Account Manager - US](https://www.linkedin.com/jobs/view/account-manager-us-at-mediaforce-4504476073)  
+6. **Coursera** – [Customer Success Manager (German-speaking)](https://job-boards.greenhouse.io/coursera/jobs/6264253004)  
+   _Dublin, Ireland / London, England | Greenhouse_
+7. **MediaForce** – [Account Manager - US](https://www.linkedin.com/jobs/view/account-manager-us-at-mediaforce-4504476073)  
    _Los Angeles, CA | LinkedIn_
-13. **Beth Israel Lahey Health** – [ED Tech (Per Diem)](https://www.linkedin.com/jobs/view/ed-tech-per-diem-at-beth-israel-lahey-health-4503909482)  
-   _Needham, MA | LinkedIn_
-14. **Alfa AI** – [Alfa Ai Jobs in Worldwide (30,000+ Open Roles)](https://www.linkedin.com/jobs/alfa-ai-jobs-worldwide)  
+8. **Alfa AI** – [Various AI Roles](https://www.linkedin.com/jobs/alfa-ai-jobs-worldwide)  
    _LinkedIn_
-15. **Lexia Learning** – [Account Executive, SaaS/New Curriculum (Inside)](https://www.linkedin.com/jobs/view/account-executive-saas-new-curriculum-inside-at-lexia-learning-4494773957)  
+9. **Lexia Learning** – [Account Executive, SaaS/New Curriculum (Inside)](https://www.linkedin.com/jobs/view/account-executive-saas-new-curriculum-inside-at-lexia-learning-4494773957)  
    _United States | LinkedIn_
-16. **Eduscholar** – [Eduscholar Jobs in Worldwide (30,000+ Open Roles)](https://www.linkedin.com/jobs/eduscholar-jobs-worldwide)  
+10. **Eduscholar** – [Various Education Roles](https://www.linkedin.com/jobs/eduscholar-jobs-worldwide)  
    _LinkedIn_
+11. **Sleekabyte Technologies** – [Various Roles](https://www.linkedin.com/jobs/sleekabyte-technologies-jobs-worldwide)  
+   _LinkedIn_
+12. **AcuityMD** – [Strategic Account Executive](https://boards.greenhouse.io/acuitymd/jobs/6282475004)  
+   _Greenhouse_
 
 ## מיקום (1)
 
-1. **חברה לא ידועה** – [מנהל/ת מכירות](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937845)  
+1. **חברה חסויה** – [מנהל /ת מכירות](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937845)  
    _טבריה | AllJobs_
 
-## תפקיד לא רלוונטי (13)
+## תפקיד לא רלוונטי (14)
 
-1. **Alice (Formerly ActiveFence)** – [(ללא כותרת)](https://www.linkedin.com/jobs/alice-%28formerly-activefence%29-jobs-worldwide?f_C=11682234)  
-   _ישראל / בריטניה | LinkedIn_
-2. **The Jewish Agency for Israel** – [Various Roles](https://jobs.secrettelaviv.com/company/the-jewish-agency-for-israel)  
+1. **חברה לא ידועה** – [(ללא כותרת)](https://www.alljobs.co.il/UserMallMobile.aspx)  
+   _AllJobs_
+2. **The Jewish Agency for Israel** – [The Jewish Agency for Israel](https://jobs.secrettelaviv.com/company/the-jewish-agency-for-israel)  
    _Israel | Secret Tel Aviv_
 3. **Oak & Luna** – [AI Video & Motion Designer](https://jobs.secrettelaviv.com/job/ai-video-motion-designer)  
    _Secret Tel Aviv_
@@ -103,10 +99,12 @@
    _Israel | Jobify_
 10. **חברה לא ידועה** – [Private Banker, UHNW – Israel Market](https://jobify360.co.il/jobs/4486911622-in)  
    _Israel | Jobify_
-11. **International FMCG Company** – [Brand Manager](https://jobify360.co.il/jobs/4495508237-in)  
-   _Jobify_
-12. **Check Point** – [Network Engineer](https://jobify360.co.il/jobs/4488080407-in)  
-   _Jobify_
-13. **חברה לא ידועה** – [Technical Support Engineer](https://jobify360.co.il/jobs/8895365-vip)  
-   _Jobify_
+11. **Check Point** – [Network Engineer](https://jobify360.co.il/jobs/4488080407-in)  
+   _Tel Aviv - Jaffa | Jobify_
+12. **חברה לא ידועה** – [Embedded Engineer](https://jobify360.co.il/jobs/4492382800-in)  
+   _Israel | Jobify_
+13. **חברה לא ידועה** – [מנהל.ת לקוחות דיגיטל](https://jobify360.co.il/jobs/39343721-dr)  
+   _Tel Aviv - Jaffa | Jobify_
+14. **חברה לא ידועה** – [Quality Assurance Specialist](https://jobify360.co.il/jobs/4496876735-in)  
+   _Haifa, Israel | Jobify_
 
