@@ -12,6 +12,18 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 26/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 0 משרות חדשות
+
+_נבדקו 30 משרות חדשות. נפסלו: 8 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 6 מחוץ לישראל, 1 מיקום, 9 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 25/12/2026
 
 ## Customer Success (1 משרות)
@@ -376,16 +388,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 4 משרות חדשות
 
 _נבדקו 67 משרות חדשות. נפסלו: 17 בכירות, 9 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 14 מחוץ לישראל, 2 מיקום, 21 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 12/12/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager / Pre-Sales (0 משרות)
-
----
-סה"כ: 0 משרות חדשות
-
-_נבדקו 74 משרות חדשות. נפסלו: 22 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 24 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
