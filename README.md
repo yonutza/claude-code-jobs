@@ -12,6 +12,17 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 27/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 0 משרות חדשות
+
+_נבדקו 0 משרות חדשות._
+
 # דוח משרות יומי - 26/12/2026
 
 ## Customer Success (0 משרות)
@@ -364,28 +375,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 5 משרות חדשות
 
 _נבדקו 87 משרות חדשות. נפסלו: 24 בכירות, 7 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 18 מחוץ לישראל, 2 מיקום, 31 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 13/12/2026
-
-## Customer Success (3 משרות)
-
-1. **PalWallet** – [Customer Success Manager – Fintech & Payments](https://jobify360.co.il/jobs/4493412888-in)
-   _Ramat Gan, Israel | Jobify_
-
-2. **Justplay** – [Customer Success Manager Enterprise](https://www.linkedin.com/jobs/justplay-jobs-worldwide?f_C=69769203)
-   _Tel Aviv-Yafo, Tel Aviv District, Israel | LinkedIn_
-
-3. **Snipki** – [Customer Success Specialist](https://www.linkedin.com/jobs/snipki-die-ki-enablement-company-jobs-worldwide)
-   _Tel Aviv District, Israel | LinkedIn_
-
-## Account Executive / Account Manager / Pre-Sales (1 משרות)
-
-1. **חברה לא ידועה** – [Account Manager, Spanish Desk](https://jobify360.co.il/jobs/4493843450-in)
-   _Jobify_
-
----
-סה"כ: 4 משרות חדשות
-
-_נבדקו 67 משרות חדשות. נפסלו: 17 בכירות, 9 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 14 מחוץ לישראל, 2 מיקום, 21 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
