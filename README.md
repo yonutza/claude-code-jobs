@@ -12,6 +12,17 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 28/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 0 משרות חדשות
+
+_נבדקו 0 משרות חדשות._
+
 # דוח משרות יומי - 27/12/2026
 
 ## Customer Success (0 משרות)
@@ -348,31 +359,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 5 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
 
 _נבדקו 85 משרות חדשות. נפסלו: 1 כפילות, 17 בכירות, 11 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 26 מחוץ לישראל, 1 מיקום, 24 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 14/12/2026
-
-## Customer Success (0 משרות)
-
-## Account Executive / Account Manager / Pre-Sales (5 משרות)
-
-1. **Riskified** – [Account Manager](https://www.linkedin.com/jobs/view/account-manager-at-riskified-4496909854?refId=f7MgeL8l6HPeOTIGCKWrVg%3D%3D&trackingId=Xslv4EgyDOCssJawPZGKGg%3D%3D)
-   _Israel | LinkedIn_
-
-2. **PointFive** – [Enterprise Customer Account Manager](https://www.linkedin.com/jobs/view/enterprise-customer-account-manager-at-pointfive-4500604000)
-   _Tel Aviv | LinkedIn_
-
-3. **קבוצת אוטו שי** – [מנהל/ת תיקי לקוחות ליסינג תפעולי](https://jobify360.co.il/jobs/35351289-dr)
-   _Jobify_
-
-4. **חברה לא ידועה** – [מנהל/ת תיקי לקוחות דובר/ת רוסית](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8901661)
-   _נתניה | AllJobs_
-
-5. **REDLattice, Inc.** – [Technical Account Manager](https://www.linkedin.com/jobs/view/technical-account-manager-at-redlattice-inc-4500162005)
-   _Tel Aviv | LinkedIn_
-
----
-סה"כ: 5 משרות חדשות
-
-_נבדקו 87 משרות חדשות. נפסלו: 24 בכירות, 7 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 18 מחוץ לישראל, 2 מיקום, 31 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
