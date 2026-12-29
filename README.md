@@ -12,6 +12,20 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 29/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (1 משרות)
+
+1. **JFrog** – [Enterprise Account Executive - Defense Sector](https://join.jfrog.com/job/?job=8516933&gh_jid=8516933)
+   _Tel Aviv/ Netanya, Israel | Greenhouse_
+
+---
+סה"כ: 1 משרות חדשות
+
+_נבדקו 1 משרות חדשות._
+
 # דוח משרות יומי - 28/12/2026
 
 ## Customer Success (0 משרות)
@@ -332,31 +346,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 9 משרות חדשות
 
 _נבדקו 85 משרות חדשות. נפסלו: 14 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 24 מחוץ לישראל, 31 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 15/12/2026
-
-## Customer Success (2 משרות)
-
-1. 🇩🇪 **Klavi** – [Customer Success Manager, At Scale (German speaking)](https://www.linkedin.com/jobs/klavi-jobs-worldwide?f_C=72690043)
-   _Gedera, Israel | LinkedIn_
-
-2. **חברה לא ידועה** – [Customer Success Manager](https://jobify360.co.il/jobs/4495010400-in)
-   _Jobify_
-
-## Account Executive / Account Manager / Pre-Sales (3 משרות)
-
-1. **חברה לא ידועה** – [מנהל /ת תיקי לקוחות לחברת אנרגיה מובילה במשק- שילוב היברידי](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8908197)
-   _Petah Tikva | AllJobs_
-
-2. **Wiz (a Google Company)** – [Account Executive-B2B Account / Regional Sales Manager - East / Business Development](https://www.linkedin.com/jobs/wiz-%28a-google-company%29-jobs-israel-oh)
-   _Israel | LinkedIn_
-
-3. **Splunk** – [Splunk Solutions Engineer - Israel](https://jobify360.co.il/jobs/4495286396-in)
-   _Israel | Jobify_
-
----
-סה"כ: 5 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
-
-_נבדקו 85 משרות חדשות. נפסלו: 1 כפילות, 17 בכירות, 11 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 26 מחוץ לישראל, 1 מיקום, 24 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
