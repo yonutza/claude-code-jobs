@@ -12,6 +12,17 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 30/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 0 משרות חדשות
+
+_נבדקו 0 משרות חדשות._
+
 # דוח משרות יומי - 29/12/2026
 
 ## Customer Success (0 משרות)
@@ -307,43 +318,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 5 משרות חדשות
 
 _נבדקו 69 משרות חדשות. נפסלו: 1 כפילות, 18 בכירות, 9 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 1 מיקום, 13 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 16/12/2026
-
-## Customer Success (5 משרות)
-
-1. **Age of Learning, Inc.** – [Customer Success Manager](https://job-boards.greenhouse.io/ageoflearninginc/jobs/4524264009)
-   _Greenhouse_
-
-2. **חברה לא ידועה** – [Customer Success Manager](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942059)
-   _AllJobs_
-
-3. **חברה לא ידועה** – [איש Customer Success](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8941190)
-   _AllJobs_
-
-4. **חברה לא ידועה** – [Customer Experience Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944230)
-   _AllJobs_
-
-5. **חברה לא ידועה** – [Junior Customer Success Manager](https://jobs.secrettelaviv.com/job/junior-customer-success-manager-20)
-   _Secret Tel Aviv_
-
-## Account Executive / Account Manager / Pre-Sales (4 משרות)
-
-1. **חברה לא ידועה** – [Technical Account Manager Architect - EMEA (Israel)](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8922296)
-   _Israel | AllJobs_
-
-2. **חברה לא ידועה** – [global channel partner manager בתל אביב יפו](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8917105)
-   _תל אביב יפו | AllJobs_
-
-3. **טלרון מקבוצת לובינסקי** – [מנהל /ת תיקי לקוחות אסטרטגיים ארצי /ת](https://jobify360.co.il/jobs/8875833-aj)
-   _Jobify_
-
-4. **D2L** – [Strategic Account Manager](https://boards.greenhouse.io/d2l/jobs/8474900)
-   _Greenhouse_
-
----
-סה"כ: 9 משרות חדשות
-
-_נבדקו 85 משרות חדשות. נפסלו: 14 בכירות, 6 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 24 מחוץ לישראל, 31 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_

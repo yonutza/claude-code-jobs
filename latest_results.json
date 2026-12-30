@@ -1,22 +1,5 @@
 {
-  "run_date": "2026-12-29T11:32:24.241582",
+  "run_date": "2026-12-30T11:11:46.969775",
   "cs": [],
-  "operations": [
-    {
-      "url": "https://join.jfrog.com/job/?job=8516933&gh_jid=8516933",
-      "company": "JFrog",
-      "title": "Enterprise Account Executive - Defense Sector",
-      "location": "Tel Aviv/ Netanya, Israel",
-      "source": "Greenhouse",
-      "description": "תפקיד מכירות בכיר בחברת JFrog המתמחה בתשתיות תוכנה לאבטחת שרשרת האספקה, עם מיקוד במערכת הביטחון הישראלית.",
-      "german": false,
-      "physical_product": false,
-      "europe_customers": false,
-      "stable_growth": true,
-      "excluded_background": false,
-      "in_israel": true,
-      "id": "greenhouse_lever_b4d6ee21b2e7d272",
-      "score": 1
-    }
-  ]
+  "operations": []
 }
