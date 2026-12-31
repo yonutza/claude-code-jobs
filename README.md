@@ -12,6 +12,17 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 31/12/2026
+
+## Customer Success (0 משרות)
+
+## Account Executive / Account Manager / Pre-Sales (0 משרות)
+
+---
+סה"כ: 0 משרות חדשות
+
+_נבדקו 0 משרות חדשות._
+
 # דוח משרות יומי - 30/12/2026
 
 ## Customer Success (0 משרות)
@@ -291,31 +302,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 6 משרות חדשות
 
 _נבדקו 71 משרות חדשות. נפסלו: 1 כפילות, 18 בכירות, 4 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 2 מיקום, 19 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 17/12/2026
-
-## Customer Success (3 משרות)
-
-1. **AppHarbr by GeoEdge** – [Customer Success Manager – AppHarbr](https://jobs.secrettelaviv.com/job/customer-success-manager-appharbr)
-   _Secret Tel Aviv_
-
-2. **Cardo** – [Customer Experience Manager](https://jobs.secrettelaviv.com/job/customer-experience-manager-13-3)
-   _Secret Tel Aviv_
-
-3. **Corsa** – [Founding Customer Success Manager](https://www.linkedin.com/jobs/view/founding-customer-success-manager-at-corsa-4494691608)
-   _תל אביב יפו | LinkedIn_
-
-## Account Executive / Account Manager / Pre-Sales (2 משרות)
-
-1. **חברה לא ידועה** – [AWS Account Manager](https://jobs.secrettelaviv.com/job/aws-account-manager-3)
-   _Secret Tel Aviv_
-
-2. **חברה לא ידועה** – [Strategic Account Executive - Public Sector](https://jobify360.co.il/jobs/4495539366-in)
-   _Jobify_
-
----
-סה"כ: 5 משרות חדשות
-
-_נבדקו 69 משרות חדשות. נפסלו: 1 כפילות, 18 בכירות, 9 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 22 מחוץ לישראל, 1 מיקום, 13 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
