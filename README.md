@@ -12,6 +12,36 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 01/01/2027
+
+## Customer Success (3 משרות)
+
+1. **Cymphony** – [Founding Customer Success Manager](https://www.linkedin.com/jobs/view/founding-customer-success-manager-at-cymphony-4499015481)
+   _LinkedIn_
+
+2. **Connecteam** – [Enterprise Customer Success Manager](https://jobs.secrettelaviv.com/job/enterprise-customer-success-manager-41)
+   _Secret Tel Aviv_
+
+3. **Bridgewise** – [Customer Success Manager](https://www.linkedin.com/jobs/bridgewise-jobs-worldwide)
+   _רמת גן, מחוז תל אביב | LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (3 משרות)
+
+1. **מור לוי טכנולוגיות** – [Sales Account Manager | איש/אשת מכירות – ציוד מחשוב](https://jobify360.co.il/jobs/4504213141-in)
+   _ראשון לציון | Jobify_
+
+2. **GALAXY NEXUS AI GROUP** – [A2P & DID Account Manager](https://www.linkedin.com/jobs/view/a2p-did-account-manager-at-galaxy-nexus-ai-group-4505543198)
+   _LinkedIn_
+
+3. **חברה לא ידועה** – [Account Manager](https://jobify360.co.il/jobs/8951366-aj)
+   _Jobify_
+
+---
+סה"כ: 6 משרות חדשות
+
+_נבדקו 57 משרות חדשות. נפסלו: 15 בכירות, 4 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 10 מחוץ לישראל, 1 מיקום, 21 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 31/12/2026
 
 ## Customer Success (0 משרות)
@@ -272,34 +302,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 7 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
 
 _נבדקו 82 משרות חדשות. נפסלו: 4 כפילות, 19 בכירות, 11 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 21 מחוץ לישראל, 1 מיקום, 19 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 18/12/2026
-
-## Customer Success (2 משרות)
-
-1. **חברה לא ידועה** – [Account Manager & Customer Success Manager, International](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945562)
-   _AllJobs_
-
-2. **MazeBolt** – [Junior Customer Success Manager](https://jobify360.co.il/jobs/4488376250-in)
-   _Jobify_
-
-## Account Executive / Account Manager / Pre-Sales (4 משרות)
-
-1. **חברה לא ידועה** – [Cyber Solutions Engineer](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8934973)
-   _תל אביב יפו | AllJobs_
-
-2. **חברה לא ידועה** – [Founding Account Executive- Israel](https://jobify360.co.il/jobs/156_A3.576-emp)
-   _Israel | Jobify_
-
-3. **חברה לא ידועה** – [Priority ERP Account Manager](https://jobify360.co.il/jobs/4485073149-in)
-   _Jobify_
-
-4. **Neo Security** – [Technical Account Manager](https://jobify360.co.il/jobs/4489955855-in)
-   _Israel | Jobify_
-
----
-סה"כ: 6 משרות חדשות
-
-_נבדקו 71 משרות חדשות. נפסלו: 1 כפילות, 18 בכירות, 4 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 20 מחוץ לישראל, 2 מיקום, 19 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_

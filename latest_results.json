@@ -1,5 +1,103 @@
 {
-  "run_date": "2026-12-31T11:29:27.695634",
-  "cs": [],
-  "operations": []
+  "run_date": "2027-01-01T11:47:17.705203",
+  "cs": [
+    {
+      "url": "https://www.linkedin.com/jobs/view/founding-customer-success-manager-at-cymphony-4499015481",
+      "company": "Cymphony",
+      "title": "Founding Customer Success Manager",
+      "location": "",
+      "source": "LinkedIn",
+      "description": "ניהול הצלחת לקוחות בשותפות עם Solutions Architect ישראלי, מיקוד ביישום טכני.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "linkedin_61b1cf99d73290c0",
+      "score": 0
+    },
+    {
+      "url": "https://jobs.secrettelaviv.com/job/enterprise-customer-success-manager-41",
+      "company": "Connecteam",
+      "title": "Enterprise Customer Success Manager",
+      "location": "",
+      "source": "Secret Tel Aviv",
+      "description": "ניהול הצלחת לקוחות ארגוניים בחברת Connecteam, עם דגש על תהליכי ניהול כוח אדם וטרנספורמציה דיגיטלית.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "secret_tel_aviv_ea71801d48588936",
+      "score": 0
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/bridgewise-jobs-worldwide",
+      "company": "Bridgewise",
+      "title": "Customer Success Manager",
+      "location": "רמת גן, מחוז תל אביב",
+      "source": "LinkedIn",
+      "description": "ניהול קשרי לקוחות בחברת Bridgewise באזור תל אביב.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "linkedin_52d3af51c3854c5e",
+      "score": 0
+    }
+  ],
+  "operations": [
+    {
+      "url": "https://jobify360.co.il/jobs/4504213141-in",
+      "company": "מור לוי טכנולוגיות",
+      "title": "Sales Account Manager | איש/אשת מכירות – ציוד מחשוב",
+      "location": "ראשון לציון",
+      "source": "Jobify",
+      "description": "משרה במכירות ציוד מחשוב עם ניהול תיקי לקוחות והרחבת פעילות.",
+      "german": false,
+      "physical_product": true,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "jobify_e179c1d052cd9965",
+      "score": 1
+    },
+    {
+      "url": "https://www.linkedin.com/jobs/view/a2p-did-account-manager-at-galaxy-nexus-ai-group-4505543198",
+      "company": "GALAXY NEXUS AI GROUP",
+      "title": "A2P & DID Account Manager",
+      "location": "",
+      "source": "LinkedIn",
+      "description": "תפקיד ניהול חשבונות מרכזיים ופיתוח הזדמנויות עסקיות בחברה המתמקדת בטכנולוגיות AI.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "linkedin_39dfbdcd2534a5be",
+      "score": 0
+    },
+    {
+      "url": "https://jobify360.co.il/jobs/8951366-aj",
+      "company": "",
+      "title": "Account Manager",
+      "location": "",
+      "source": "Jobify",
+      "description": "תפקיד ניהול קשרים עם לקוחות אסטרטגיים עם דרישות גבוהות לתקשורת ויוזמה.",
+      "german": false,
+      "physical_product": false,
+      "europe_customers": false,
+      "stable_growth": false,
+      "excluded_background": false,
+      "in_israel": true,
+      "id": "jobify_4fe0b6d3e938335a",
+      "score": 0
+    }
+  ]
 }
