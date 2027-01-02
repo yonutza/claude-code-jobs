@@ -12,6 +12,36 @@ an OpenAI model extracts and scores, job_scraper.py filters/deduplicates.
   applications are dropped before the report is written.
 - Keeps the last 14 days of reports below, so a missed day is still visible.
 
+# דוח משרות יומי - 02/01/2027
+
+## Customer Success (3 משרות)
+
+1. **Pixellot** – [Customer Success & Account Manager](https://www.linkedin.com/jobs/pixellot-ai-sports-media-%26-intelligence-jobs-worldwide)
+   _Tel Aviv-Yafo, Tel Aviv District, Israel | LinkedIn_
+
+2. **חברה לא ידועה** – [נציג /ת Customer Success ותמיכה טכנית](https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8963174)
+   _ירושלים | AllJobs_
+
+3. **Goodie AI** – [Customer Success Manager](https://www.linkedin.com/jobs/goodie-ai-jobs-worldwide?f_C=104952666)
+   _LinkedIn_
+
+## Account Executive / Account Manager / Pre-Sales (3 משרות)
+
+1. **Kaltura** – [Education Account Manager](https://jobify360.co.il/jobs/587_25.571-emp)
+   _Israel | Jobify_
+
+2. **Lumana** – [Enterprise Account Executive, Healthcare](https://www.linkedin.com/jobs/view/enterprise-account-executive-healthcare-at-lumana-4507346522)
+   _LinkedIn_
+
+3. **JoVE** – [Sales Account Executive, EdTech](https://www.linkedin.com/jobs/view/sales-account-executive-edtech-at-jove-4506222373)
+   _LinkedIn_
+
+---
+סה"כ: 6 משרות חדשות
+
+_נבדקו 47 משרות חדשות. נפסלו: 11 בכירות, 5 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 8 מחוץ לישראל, 1 מיקום, 16 תפקיד לא רלוונטי._
+_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
+
 # דוח משרות יומי - 01/01/2027
 
 ## Customer Success (3 משרות)
@@ -269,37 +299,4 @@ _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)
 סה"כ: 8 משרות חדשות
 
 _נבדקו 66 משרות חדשות. נפסלו: 1 כפילות, 13 בכירות, 10 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 12 מחוץ לישראל, 2 מיקום, 20 תפקיד לא רלוונטי._
-_[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
-
-# דוח משרות יומי - 19/12/2026
-
-## Customer Success (1 משרות)
-
-1. 🇩🇪 **Roomten** – [Customer Success Manager: German Speaking](https://www.linkedin.com/jobs/roomten-jobs-worldwide?f_C=2744521)
-   _Tel Aviv District, Israel | LinkedIn_
-
-## Account Executive / Account Manager / Pre-Sales (6 משרות)
-
-1. **Loora** – [Account Executive](https://jobify360.co.il/jobs/4484175349-in)
-   _Israel | Jobify_
-
-2. **חברה לא ידועה** – [AWS Cloud Presale Solution Architect](https://jobs.secrettelaviv.com/job/aws-cloud-presale-solution-architect)
-   _Secret Tel Aviv_
-
-3. **חברה לא ידועה** – [Technical Account Manager](https://jobify360.co.il/jobs/8915723-vip)
-   _Jobify_
-
-4. **Attribute™** – [Account Executive - Attribute™, Israel & APAC](https://jobify360.co.il/jobs/4491329191-in)
-   _Tel Aviv | Jobify_
-
-5. **חברה לא ידועה** – [Account Executive](https://jobify360.co.il/jobs/4488286899-in)
-   _Israel | Jobify_
-
-6. **Base44** – [Enterprise Account Executive - Base44](https://jobify360.co.il/jobs/135_744000161860850-emp)
-   _Jobify_
-
----
-סה"כ: 7 משרות חדשות | 1 עם יתרון גרמנית 🇩🇪
-
-_נבדקו 82 משרות חדשות. נפסלו: 4 כפילות, 19 בכירות, 11 דרישת רקע (משפטי/הנדסה/חשבונאות/תכנות), 21 מחוץ לישראל, 1 מיקום, 19 תפקיד לא רלוונטי._
 _[לרשימת המשרות שנפסלו, עם קישורים](rejected_jobs.md)_
